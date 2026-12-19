@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Data: raw data is large and has its own source; generated data can be rebuilt.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+# The dataset currently sitting in the project root
+WELFake_Dataset.csv
+
+# Saved models (large, rebuilt by training)
+models/*
+!models/.gitkeep
+
+# Secrets
+.env
