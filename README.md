@@ -61,15 +61,20 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | Step | Notebook | Doc |
 |------|----------|-----|
 | 0. Setup | – | [docs/step_00_setup.md](docs/step_00_setup.md) |
+| 1. Data inspection | `notebooks/01_data_exploration.ipynb` | [docs/step_01_data_exploration.md](docs/step_01_data_exploration.md) |
 
 More rows are added as the steps are completed.
 
 ## Dataset
 
-- **Name:** WELFake (`WELFake_Dataset.csv`)
-- **Columns (from the CSV header):** an unnamed index column, `title`, `text`, `label`
+- **Name:** WELFake (`data/raw/WELFake_Dataset.csv`, 72,134 rows)
+- **Columns:** an unnamed row-number column (loaded as `row_id`), `title`, `text`, `label` (0/1).
+  There are no subject, date or source columns.
+- **Language:** English (99.08% of non-blank texts, according to langdetect)
+- **Balance:** label 0: 35,028 (48.56%), label 1: 37,106 (51.44%)
 - **Source & licence:** *to be confirmed with the project owner*
-- **Label meaning:** *to be confirmed in step 1*
+- **Label meaning:** *to be confirmed with the project owner*. The data suggests 0 = real,
+  1 = fake (see docs/step_01_data_exploration.md).
 
 ## Results
 

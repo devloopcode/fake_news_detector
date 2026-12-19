@@ -7,6 +7,9 @@ scipy==1.18.1
 matplotlib==3.11.2
 PyYAML==6.0.5
 
+# Step 1: language identification
+langdetect==1.0.9
+
 # Notebooks
 jupyter==1.1.1
 ipykernel==7.4.0

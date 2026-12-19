@@ -1,0 +1,90 @@
+{
+  "n_rows": 72134,
+  "columns": [
+    "row_id",
+    "title",
+    "text",
+    "label"
+  ],
+  "missing": {
+    "row_id": {
+      "n_missing": 0,
+      "n_blank": 0
+    },
+    "title": {
+      "n_missing": 558,
+      "n_blank": 0
+    },
+    "text": {
+      "n_missing": 39,
+      "n_blank": 744
+    },
+    "label": {
+      "n_missing": 0,
+      "n_blank": 0
+    }
+  },
+  "duplicates": {
+    "dup_rows_title_text": 8456,
+    "dup_rows_text": 8636,
+    "unique_texts_duplicated": 7729,
+    "texts_with_both_labels": 0,
+    "rows_with_conflicting_text": 0
+  },
+  "label_counts": {
+    "0": 35028,
+    "1": 37106
+  },
+  "language_counts": {
+    "en": 70698,
+    "unknown": 870,
+    "ru": 156,
+    "es": 150,
+    "de": 112,
+    "fr": 46,
+    "ar": 19,
+    "sw": 14,
+    "pt": 12,
+    "tr": 7,
+    "pl": 5,
+    "so": 5,
+    "it": 5,
+    "nl": 4,
+    "ro": 4,
+    "no": 4,
+    "hr": 3,
+    "vi": 2,
+    "tl": 2,
+    "af": 2,
+    "el": 2,
+    "cy": 2,
+    "fi": 1,
+    "et": 1,
+    "da": 1,
+    "zh-cn": 1,
+    "hu": 1,
+    "ca": 1,
+    "sq": 1,
+    "id": 1,
+    "sv": 1,
+    "lt": 1
+  },
+  "median_text_words_by_label": {
+    "0": 427.0,
+    "1": 369.0
+  },
+  "label_evidence_pct": {
+    "% of label 0": {
+      "text contains '(Reuters)'": 60.71,
+      "title ends with '- The New York Times'": 17.77,
+      "title ends with '- Breitbart'": 6.67,
+      "title has 3+ consecutive ALL-CAPS words": 0.05
+    },
+    "% of label 1": {
+      "text contains '(Reuters)'": 0.04,
+      "title ends with '- The New York Times'": 0.0,
+      "title ends with '- Breitbart'": 0.01,
+      "title has 3+ consecutive ALL-CAPS words": 25.12
+    }
+  }
+}
