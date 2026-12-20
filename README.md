@@ -62,6 +62,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 |------|----------|-----|
 | 0. Setup | – | [docs/step_00_setup.md](docs/step_00_setup.md) |
 | 1. Data inspection | `notebooks/01_data_exploration.ipynb` | [docs/step_01_data_exploration.md](docs/step_01_data_exploration.md) |
+| 2. Leakage audit | `notebooks/02_leakage_audit.ipynb` | [docs/step_02_leakage_audit.md](docs/step_02_leakage_audit.md) |
 
 More rows are added as the steps are completed.
 
@@ -72,9 +73,16 @@ More rows are added as the steps are completed.
   There are no subject, date or source columns.
 - **Language:** English (99.08% of non-blank texts, according to langdetect)
 - **Balance:** label 0: 35,028 (48.56%), label 1: 37,106 (51.44%)
-- **Source & licence:** *to be confirmed with the project owner*
-- **Label meaning:** *to be confirmed with the project owner*. The data suggests 0 = real,
-  1 = fake (see docs/step_01_data_exploration.md).
+- **Source:** Kaggle. Originally published by Verma et al., "WELFake: Word Embedding
+  over Linguistic Features for Fake News Detection", *IEEE Transactions on
+  Computational Social Systems*, 2021. It merges four earlier datasets (Kaggle,
+  McIntire, Reuters, BuzzFeed Political).
+- **Licence:** *to be confirmed (check the Kaggle page you downloaded it from)*
+- **Label meaning:** **0 = real, 1 = fake** (confirmed from the data. This is the
+  opposite of the description often published with the dataset; see docs/step_01).
+- **Known issue:** labels come from the *source website*, not from fact-checking each
+  article. 14 source/format shortcuts alone label 74.40% of articles with 99.95%
+  accuracy (docs/step_02_leakage_audit.md).
 
 ## Results
 

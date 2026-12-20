@@ -17,3 +17,9 @@ Every important choice, in order. Newest at the bottom.
 | 2026-12-19 | 1 | Treat the dataset as English | langdetect: 99.08% of non-blank texts are English. Non-English texts (mostly label 1) are flagged for step 2. |
 | 2026-12-19 | 1 | Refer to labels as "label 0 / label 1" until the owner confirms their meaning | The data suggests 0 = real, 1 = fake, but the commonly published description says the opposite. |
 | 2026-12-19 | 1 | Added `src/fake_news/eda.py` (not in the target structure) | Keeps exploration helpers separate from loading (`data.py`) and cleaning (`preprocess.py`). |
+| 2026-12-20 | 2 | Label mapping **0 = real, 1 = fake** (confirmed by the owner); stored in `config.yaml` as `label_names`, `positive_label: 1` | The data's evidence ("(Reuters)" in 60.71% of label 0). This is the opposite of the commonly published WELFake description. |
+| 2026-12-20 | 2 | Dataset source: Kaggle (licence still to confirm) | Confirmed by the owner. |
+| 2026-12-20 | 2 | Leakage measured with regex patterns + purity/coverage, without training any model | Transparent, and avoids using the future test set to make decisions. |
+| 2026-12-20 | 2 | Near-duplicates: MinHash (128 permutations, 5-word shingles), Jaccard ≥ 0.8 | Standard document-dedup setting. 41 s on the full data. |
+| 2026-12-20 | 2 | Shortcut "rule" = ≥ 100 matches and purity ≥ 0.99 | Counts only near-perfect, common shortcuts. |
+| 2026-12-20 | 2 | **Proposed** removals R1–R6, T1–T6, H1–H3 (see step 2 doc). **Pending the owner's decision.** | 14 rules label 74.40% of the dataset with 99.95% accuracy without reading content. |

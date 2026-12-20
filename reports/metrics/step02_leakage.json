@@ -1,0 +1,313 @@
+{
+  "duplicates": {
+    "exact text": {
+      "n_keys_duplicated": 7729,
+      "n_rows_in_duplicates": 16365,
+      "n_keys_cross_label": 0,
+      "n_rows_cross_label": 0
+    },
+    "normalized text": {
+      "n_keys_duplicated": 7990,
+      "n_rows_in_duplicates": 16920,
+      "n_keys_cross_label": 0,
+      "n_rows_cross_label": 0
+    },
+    "exact title": {
+      "n_keys_duplicated": 8349,
+      "n_rows_in_duplicates": 17578,
+      "n_keys_cross_label": 4,
+      "n_rows_cross_label": 10
+    },
+    "normalized title": {
+      "n_keys_duplicated": 8390,
+      "n_rows_in_duplicates": 17802,
+      "n_keys_cross_label": 7,
+      "n_rows_cross_label": 19
+    }
+  },
+  "near_duplicates": {
+    "n_texts": 71338,
+    "n_groups": 61640,
+    "n_groups_size_gt1": 8137,
+    "n_texts_in_groups_size_gt1": 17835,
+    "n_redundant_texts": 9698,
+    "n_groups_mixed_labels": 7,
+    "n_texts_in_mixed_groups": 20
+  },
+  "pattern_rates": {
+    "reuters_tag": {
+      "n_matches": 21282,
+      "pct_label_0": 60.7114,
+      "pct_label_1": 0.0431,
+      "majority_label": 0,
+      "purity": 0.9992
+    },
+    "reuters_dateline_start": {
+      "n_matches": 19602,
+      "pct_label_0": 55.9609,
+      "pct_label_1": 0.0,
+      "majority_label": 0,
+      "purity": 1.0
+    },
+    "mentions_reuters": {
+      "n_matches": 22299,
+      "pct_label_0": 61.7877,
+      "pct_label_1": 1.7679,
+      "majority_label": 0,
+      "purity": 0.9706
+    },
+    "mentions_nytimes": {
+      "n_matches": 4074,
+      "pct_label_0": 6.2893,
+      "pct_label_1": 5.0423,
+      "majority_label": 0,
+      "purity": 0.5407
+    },
+    "mentions_breitbart": {
+      "n_matches": 3242,
+      "pct_label_0": 5.173,
+      "pct_label_1": 3.8538,
+      "majority_label": 0,
+      "purity": 0.5589
+    },
+    "mentions_21wire": {
+      "n_matches": 1496,
+      "pct_label_0": 0.0,
+      "pct_label_1": 4.0317,
+      "majority_label": 1,
+      "purity": 1.0
+    },
+    "getty_images": {
+      "n_matches": 4049,
+      "pct_label_0": 0.0143,
+      "pct_label_1": 10.8985,
+      "majority_label": 1,
+      "purity": 0.9988
+    },
+    "featured_image": {
+      "n_matches": 8399,
+      "pct_label_0": 0.0029,
+      "pct_label_1": 22.6325,
+      "majority_label": 1,
+      "purity": 0.9999
+    },
+    "screen_capture": {
+      "n_matches": 3340,
+      "pct_label_0": 0.1627,
+      "pct_label_1": 8.8476,
+      "majority_label": 1,
+      "purity": 0.9829
+    },
+    "twitter_handle": {
+      "n_matches": 10106,
+      "pct_label_0": 8.1306,
+      "pct_label_1": 19.5602,
+      "majority_label": 1,
+      "purity": 0.7182
+    },
+    "pic_twitter": {
+      "n_matches": 4009,
+      "pct_label_0": 0.02,
+      "pct_label_1": 10.7853,
+      "majority_label": 1,
+      "purity": 0.9983
+    },
+    "url_in_text": {
+      "n_matches": 5075,
+      "pct_label_0": 0.6852,
+      "pct_label_1": 13.0302,
+      "majority_label": 1,
+      "purity": 0.9527
+    },
+    "url_in_title": {
+      "n_matches": 71,
+      "pct_label_0": 0.0314,
+      "pct_label_1": 0.1617,
+      "majority_label": 1,
+      "purity": 0.8451
+    },
+    "lost_apostrophe_s": {
+      "n_matches": 29847,
+      "pct_label_0": 25.8222,
+      "pct_label_1": 56.061,
+      "majority_label": 1,
+      "purity": 0.697
+    },
+    "lost_apostrophe_t": {
+      "n_matches": 15697,
+      "pct_label_0": 4.602,
+      "pct_label_1": 37.9588,
+      "majority_label": 1,
+      "purity": 0.8973
+    },
+    "curly_quotes_text": {
+      "n_matches": 33256,
+      "pct_label_0": 65.2906,
+      "pct_label_1": 27.9901,
+      "majority_label": 0,
+      "purity": 0.6877
+    },
+    "title_suffix_nyt": {
+      "n_matches": 6223,
+      "pct_label_0": 17.7658,
+      "pct_label_1": 0.0,
+      "majority_label": 0,
+      "purity": 1.0
+    },
+    "title_suffix_breitbart": {
+      "n_matches": 2340,
+      "pct_label_0": 6.6747,
+      "pct_label_1": 0.0054,
+      "majority_label": 0,
+      "purity": 0.9991
+    },
+    "title_any_source_suffix": {
+      "n_matches": 10861,
+      "pct_label_0": 25.5481,
+      "pct_label_1": 5.1528,
+      "majority_label": 0,
+      "purity": 0.824
+    },
+    "title_allcaps_3": {
+      "n_matches": 9337,
+      "pct_label_0": 0.0485,
+      "pct_label_1": 25.1172,
+      "majority_label": 1,
+      "purity": 0.9982
+    },
+    "title_media_tag": {
+      "n_matches": 8911,
+      "pct_label_0": 0.0114,
+      "pct_label_1": 24.0042,
+      "majority_label": 1,
+      "purity": 0.9996
+    },
+    "title_exclamation": {
+      "n_matches": 4030,
+      "pct_label_0": 0.1998,
+      "pct_label_1": 10.6721,
+      "majority_label": 1,
+      "purity": 0.9826
+    },
+    "year_2015": {
+      "n_matches": 7316,
+      "pct_label_0": 12.5414,
+      "pct_label_1": 7.8774,
+      "majority_label": 0,
+      "purity": 0.6005
+    },
+    "year_2016": {
+      "n_matches": 15422,
+      "pct_label_0": 15.0651,
+      "pct_label_1": 27.3406,
+      "majority_label": 1,
+      "purity": 0.6578
+    },
+    "year_2017": {
+      "n_matches": 4648,
+      "pct_label_0": 6.2636,
+      "pct_label_1": 6.6135,
+      "majority_label": 1,
+      "purity": 0.528
+    },
+    "year_2018": {
+      "n_matches": 1941,
+      "pct_label_0": 4.525,
+      "pct_label_1": 0.9594,
+      "majority_label": 0,
+      "purity": 0.8166
+    },
+    "blank_text": {
+      "n_matches": 783,
+      "pct_label_0": 0.0029,
+      "pct_label_1": 2.1075,
+      "majority_label": 1,
+      "purity": 0.9987
+    },
+    "missing_title": {
+      "n_matches": 558,
+      "pct_label_0": 0.0,
+      "pct_label_1": 1.5038,
+      "majority_label": 1,
+      "purity": 1.0
+    },
+    "non_english": {
+      "n_matches": 566,
+      "pct_label_0": 0.0086,
+      "pct_label_1": 1.5173,
+      "majority_label": 1,
+      "purity": 0.9947
+    },
+    "text_under_20_words": {
+      "n_matches": 1064,
+      "pct_label_0": 0.4482,
+      "pct_label_1": 2.4443,
+      "majority_label": 1,
+      "purity": 0.8524
+    },
+    "title_over_30_words": {
+      "n_matches": 191,
+      "pct_label_0": 0.0,
+      "pct_label_1": 0.5147,
+      "majority_label": 1,
+      "purity": 1.0
+    },
+    "near_duplicate_copy": {
+      "n_matches": 9698,
+      "pct_label_0": 2.0641,
+      "pct_label_1": 24.1875,
+      "majority_label": 1,
+      "purity": 0.9254
+    }
+  },
+  "shortcut_coverage_all": {
+    "rules": [
+      "reuters_tag",
+      "reuters_dateline_start",
+      "mentions_21wire",
+      "getty_images",
+      "featured_image",
+      "pic_twitter",
+      "title_suffix_nyt",
+      "title_suffix_breitbart",
+      "title_allcaps_3",
+      "title_media_tag",
+      "blank_text",
+      "missing_title",
+      "non_english",
+      "title_over_30_words"
+    ],
+    "n_covered": 53668,
+    "coverage_pct": 74.4004214378795,
+    "coverage_pct_by_label": {
+      "0": 85.19184652278177,
+      "1": 64.21333477065704
+    },
+    "n_ties": 24,
+    "rule_accuracy": 0.9994593990008203
+  },
+  "shortcut_coverage_without_reuters": {
+    "rules": [
+      "mentions_21wire",
+      "getty_images",
+      "featured_image",
+      "pic_twitter",
+      "title_suffix_nyt",
+      "title_suffix_breitbart",
+      "title_allcaps_3",
+      "title_media_tag",
+      "blank_text",
+      "missing_title",
+      "non_english",
+      "title_over_30_words"
+    ],
+    "n_covered": 32402,
+    "coverage_pct": 44.91917819613497,
+    "coverage_pct_by_label": {
+      "0": 24.503254539225765,
+      "1": 64.19177491510807
+    },
+    "n_ties": 17,
+    "rule_accuracy": 0.9993206731511503
+  }
+}

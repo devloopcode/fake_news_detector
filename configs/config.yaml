@@ -19,6 +19,14 @@ data:
   text_column: text
   title_column: title
   label_column: label
+  # Label meaning, confirmed by the project owner in step 2 (evidence in step 1:
+  # '(Reuters)' in 60.71% of label 0 vs 0.04% of label 1).
+  # NOTE: this is the opposite of the description often published with WELFake.
+  label_names:
+    0: real
+    1: fake
+  # The class we want to detect: precision/recall are reported for it.
+  positive_label: 1
 
 split:
   # Filled in and used in step 4.
