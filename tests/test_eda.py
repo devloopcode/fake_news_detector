@@ -79,3 +79,8 @@ def test_plots_write_files(toy: pd.DataFrame, tmp_path: Path) -> None:
     df = eda.add_length_columns(toy)
     p2 = eda.plot_length_hist(df, "text_words", tmp_path / "len.png", "t", "words")
     assert p1.is_file() and p2.is_file()
+
+
+def test_plot_bar(tmp_path: Path) -> None:
+    p = eda.plot_bar(pd.Series({"a": 3, "b": 5}), tmp_path / "bar.png", "t", "x", "y")
+    assert p.is_file()

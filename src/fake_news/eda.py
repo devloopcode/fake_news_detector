@@ -228,3 +228,24 @@ def plot_length_hist(
     fig.savefig(path, dpi=120)
     plt.close(fig)
     return path
+
+
+def plot_bar(
+    values: pd.Series, path: Path, title: str, xlabel: str, ylabel: str, fmt: str = "{:,.0f}"
+) -> Path:
+    """Simple bar chart of a Series (index = bar names), with values written on top."""
+    fig, ax = plt.subplots(figsize=(8, 4))
+    bars = ax.bar([str(i) for i in values.index], values.to_numpy(), color="#4C72B0")
+    for bar, v in zip(bars, values.to_numpy()):
+        ax.annotate(fmt.format(v), (bar.get_x() + bar.get_width() / 2, v),
+                    ha="center", va="bottom", fontsize=8)
+    ax.set_title(title)
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    ax.set_ylim(0, values.max() * 1.15)
+    plt.setp(ax.get_xticklabels(), rotation=15, ha="right")
+    fig.tight_layout()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path, dpi=120)
+    plt.close(fig)
+    return path

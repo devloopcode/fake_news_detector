@@ -28,6 +28,16 @@ data:
   # The class we want to detect: precision/recall are reported for it.
   positive_label: 1
 
+preprocess:
+  # Options for fake_news.preprocess.normalize (step 3). De-leaking (step 2
+  # proposal R/T/H, approved) is always applied before these.
+  lowercase: true
+  numbers: keep            # keep | token | remove
+  punctuation: keep_excl_q # keep | remove | keep_excl_q (keep ! and ? as tokens)
+  remove_stopwords: false  # TF-IDF down-weights common words already
+  lemmatize: false         # tested in step 3 and kept off (see docs/step_03)
+  processed_file: clean.parquet
+
 split:
   # Filled in and used in step 4.
   test_size: 0.15

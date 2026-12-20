@@ -15,26 +15,36 @@ New terms are added at each step (the step number is in brackets).
 | **Data leakage** [0] | When information that would not be available in real use (or that reveals the answer) sneaks into training, so scores look better than they really are. Studied in step 2. |
 | **Datasheet (for a dataset)** [1] | A document describing a dataset's origin, labels, collection process and known biases. |
 | **Dateline** [2] | The place/agency line at the start of a news article, e.g. `WASHINGTON (Reuters) -`. |
+| **De-leaking** [3] | Removing source fingerprints (tags, credits, sign-offs) from text so the model can't use them to guess the label. |
 | **Document** [1] | One text in a corpus (here, one article). |
 | **EDA (Exploratory Data Analysis)** [1] | Inspecting data with counts, tables and charts before modelling. |
 | **Exact duplicate** [1] | A text that appears more than once, character for character. |
 | **Jaccard similarity** [2] | Size of the intersection of two sets divided by the size of their union (0 = nothing shared, 1 = identical). |
 | **Label noise** [2] | Labels that are wrong or inconsistent for some examples. |
 | **Language identification** [1] | Automatically detecting which language a text is written in. |
+| **Lemmatization** [3] | Reducing a word to its dictionary form using a vocabulary: `running` → `run`, `geese` → `goose`. |
 | **Log scale** [1] | An axis where each step multiplies the value (1, 10, 100…), for heavy-tailed data. |
+| **Lowercasing** [3] | Converting text to lower case so `Trump`, `TRUMP` and `trump` count as one word. |
 | **LSH (Locality-Sensitive Hashing)** [2] | Hashing that puts similar items in the same bucket, so near-duplicates are found without comparing every pair. |
 | **MinHash** [2] | A short signature of a set whose matching positions estimate the Jaccard similarity between two sets. |
 | **Near-duplicate** [1] | Texts that are almost identical (e.g. same article, different headline). |
+| **Normalization (text)** [3] | Making equivalent text look the same: case, quotes, numbers, punctuation, whitespace. |
+| **Parquet** [3] | A compressed, column-based file format. It keeps column types and loads much faster than CSV. |
 | **Purity (of a pattern)** [2] | Among documents containing a pattern, the share that belong to its majority class. |
 | **Random seed** [0] | A starting number for a random number generator. The same seed gives the same "random" sequence, which makes results reproducible. |
+| **Regular expression (regex)** [3] | A pattern language for finding text, e.g. `\(Reuters\)` matches the literal `(Reuters)`. |
 | **Reproducibility** [0] | Being able to rerun the project and get exactly the same numbers. |
 | **Shingle** [2] | An overlapping sequence of k words (or characters) from a text, used to compare texts as sets. |
 | **Shortcut / spurious feature** [1] | A pattern that predicts the label in this dataset but is not what we want the model to learn (e.g. `(Reuters)`). |
 | **Smoke test** [0] | A minimal test that checks the basics work (the package imports, libraries are installed) before testing real logic. |
 | **Source-based labelling** [2] | Giving every article the label of the website it came from, instead of checking each article. |
 | **Source-disjoint split** [2] | A train/test split where no source (website) appears in more than one split. |
+| **Stemming** [3] | Cutting word endings by rules, without a dictionary: `studies` → `studi`. Cruder than lemmatization. |
+| **Stopwords** [3] | Very frequent function words (`the`, `and`, `of`) that are often removed before bag-of-words models. |
 | **Test set** [0] | Data held back until the very end and used once to estimate real-world performance. Never used for choosing models. |
 | **Token** [1] | The basic unit of text a model processes, usually a word or sub-word. |
 | **Union-find** [2] | A data structure that merges items into groups: if A~B and B~C, then A, B and C end up in one group. |
 | **Validation set** [0] | Data used to compare models and choose settings. It is separate from training data and from the test set. |
 | **Virtual environment** [0] | An isolated Python installation per project, so its package versions don't clash with other projects. |
+| **Vocabulary** [3] | The set of distinct tokens in a corpus. Its size drives the number of features in a bag-of-words model. |
+| **WordNet** [3] | A large English dictionary of words and their relations, used by NLTK's lemmatizer. |

@@ -1,0 +1,411 @@
+{
+  "options": {
+    "lowercase": true,
+    "numbers": "keep",
+    "punctuation": "keep_excl_q",
+    "remove_stopwords": false,
+    "lemmatize": false
+  },
+  "chars_removed_pct": {
+    "real": {
+      "mean": 1.9,
+      "50%": 1.18,
+      "75%": 2.21,
+      "max": 49.58
+    },
+    "fake": {
+      "mean": 2.75,
+      "50%": 1.23,
+      "75%": 3.06,
+      "max": 100.0
+    }
+  },
+  "rows_kept_for_reaudit": 61108,
+  "pattern_rates_before_after": {
+    "reuters_tag": {
+      "real before %": 60.461,
+      "fake before %": 0.045,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "reuters_dateline_start": {
+      "real before %": 55.764,
+      "fake before %": 0.0,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "mentions_reuters": {
+      "real before %": 61.54,
+      "fake before %": 1.641,
+      "real after %": 14.199,
+      "fake after %": 1.537,
+      "purity after": 0.922
+    },
+    "mentions_nytimes": {
+      "real before %": 6.391,
+      "fake before %": 4.886,
+      "real after %": 5.805,
+      "fake after %": 4.771,
+      "purity after": 0.609
+    },
+    "mentions_breitbart": {
+      "real before %": 5.26,
+      "fake before %": 3.525,
+      "real after %": 4.907,
+      "fake after %": 3.439,
+      "purity after": 0.646
+    },
+    "mentions_21wire": {
+      "real before %": 0.0,
+      "fake before %": 2.786,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "getty_images": {
+      "real before %": 0.015,
+      "fake before %": 14.968,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "featured_image": {
+      "real before %": 0.003,
+      "fake before %": 31.093,
+      "real after %": 0.003,
+      "fake after %": 0.0,
+      "purity after": 1.0
+    },
+    "screen_capture": {
+      "real before %": 0.16,
+      "fake before %": 11.802,
+      "real after %": 0.0,
+      "fake after %": 0.037,
+      "purity after": 1.0
+    },
+    "twitter_handle": {
+      "real before %": 8.272,
+      "fake before %": 20.69,
+      "real after %": 0.003,
+      "fake after %": 0.007,
+      "purity after": 0.667
+    },
+    "pic_twitter": {
+      "real before %": 0.02,
+      "fake before %": 11.44,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "url_in_text": {
+      "real before %": 0.685,
+      "fake before %": 13.126,
+      "real after %": 0.035,
+      "fake after %": 0.007,
+      "purity after": 0.857
+    },
+    "url_in_title": {
+      "real before %": 0.032,
+      "fake before %": 0.142,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "lost_apostrophe_s": {
+      "real before %": 25.573,
+      "fake before %": 59.601,
+      "real after %": 91.198,
+      "fake after %": 87.799,
+      "purity after": 0.571
+    },
+    "lost_apostrophe_t": {
+      "real before %": 4.531,
+      "fake before %": 42.025,
+      "real after %": 36.384,
+      "fake after %": 58.87,
+      "purity after": 0.558
+    },
+    "curly_quotes_text": {
+      "real before %": 65.978,
+      "fake before %": 27.71,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "title_suffix_nyt": {
+      "real before %": 18.138,
+      "fake before %": 0.0,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "title_suffix_breitbart": {
+      "real before %": 6.811,
+      "fake before %": 0.004,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "title_any_source_suffix": {
+      "real before %": 26.048,
+      "fake before %": 4.901,
+      "real after %": 0.23,
+      "fake after %": 0.28,
+      "purity after": 0.513
+    },
+    "title_allcaps_3": {
+      "real before %": 0.05,
+      "fake before %": 20.343,
+      "real after %": 0.05,
+      "fake after %": 20.22,
+      "purity after": 0.997
+    },
+    "title_media_tag": {
+      "real before %": 0.012,
+      "fake before %": 24.39,
+      "real after %": 0.0,
+      "fake after %": 0.0,
+      "purity after": NaN
+    },
+    "title_exclamation": {
+      "real before %": 0.198,
+      "fake before %": 8.859,
+      "real after %": 0.192,
+      "fake after %": 8.765,
+      "purity after": 0.973
+    },
+    "year_2015": {
+      "real before %": 12.593,
+      "fake before %": 7.344,
+      "real after %": 12.593,
+      "fake after %": 7.27,
+      "purity after": 0.689
+    },
+    "year_2016": {
+      "real before %": 15.085,
+      "fake before %": 26.777,
+      "real after %": 15.085,
+      "fake after %": 26.781,
+      "purity after": 0.581
+    },
+    "year_2017": {
+      "real before %": 6.274,
+      "fake before %": 6.322,
+      "real after %": 6.274,
+      "fake after %": 6.867,
+      "purity after": 0.539
+    },
+    "year_2018": {
+      "real before %": 4.554,
+      "fake before %": 1.041,
+      "real after %": 4.554,
+      "fake after %": 1.041,
+      "purity after": 0.848
+    }
+  },
+  "shortcut_coverage_before": {
+    "rules": [
+      "reuters_tag",
+      "reuters_dateline_start",
+      "mentions_21wire",
+      "getty_images",
+      "featured_image",
+      "pic_twitter",
+      "title_suffix_nyt",
+      "title_suffix_breitbart",
+      "title_allcaps_3",
+      "title_media_tag"
+    ],
+    "n_covered": 46183,
+    "coverage_pct": 75.57602932512928,
+    "coverage_pct_by_label": {
+      "0": 85.44813108636072,
+      "1": 62.946661693397985
+    },
+    "n_ties": 18,
+    "rule_accuracy": 0.9994368027726632
+  },
+  "shortcut_coverage_after": {
+    "rules": [
+      "title_allcaps_3"
+    ],
+    "n_covered": 5438,
+    "coverage_pct": 8.89899849446881,
+    "coverage_pct_by_label": {
+      "0": 0.04956557233657939,
+      "1": 20.220067139127192
+    },
+    "n_ties": 0,
+    "rule_accuracy": 0.9968738506803972
+  },
+  "vocabulary_size": {
+    "raw (case-sensitive)": 242478,
+    "de-leaked": 220586,
+    "+ lowercase (saved)": 174046,
+    "+ stopwords removed": 173730,
+    "+ lemmatized": 149995
+  },
+  "median_tokens": {
+    "real": {
+      "saved (lowercase)": 445.0,
+      "no stopwords": 257.0
+    },
+    "fake": {
+      "saved (lowercase)": 397.0,
+      "no stopwords": 212.0
+    }
+  },
+  "exact_dups_after_cleaning": 1,
+  "top_edges_after_cleaning": {
+    "start": {
+      "u s president donald": {
+        "label_0": 789,
+        "label_1": 0,
+        "total": 789,
+        "purity": 1.0
+      },
+      "president donald trump s": {
+        "label_0": 186,
+        "label_1": 2,
+        "total": 188,
+        "purity": 0.989
+      },
+      "the u s senate": {
+        "label_0": 177,
+        "label_1": 2,
+        "total": 179,
+        "purity": 0.989
+      },
+      "u s president elect": {
+        "label_0": 170,
+        "label_1": 0,
+        "total": 170,
+        "purity": 1.0
+      },
+      "u s secretary of": {
+        "label_0": 152,
+        "label_1": 2,
+        "total": 154,
+        "purity": 0.987
+      },
+      "good evening here s": {
+        "label_0": 145,
+        "label_1": 0,
+        "total": 145,
+        "purity": 1.0
+      },
+      "u s president barack": {
+        "label_0": 144,
+        "label_1": 0,
+        "total": 144,
+        "purity": 1.0
+      },
+      "president elect donald trump": {
+        "label_0": 117,
+        "label_1": 23,
+        "total": 140,
+        "purity": 0.836
+      },
+      "british prime minister theresa": {
+        "label_0": 107,
+        "label_1": 0,
+        "total": 107,
+        "purity": 1.0
+      },
+      "u s republican presidential": {
+        "label_0": 104,
+        "label_1": 0,
+        "total": 104,
+        "purity": 1.0
+      },
+      "the u s house": {
+        "label_0": 102,
+        "label_1": 0,
+        "total": 102,
+        "purity": 1.0
+      },
+      "russian president vladimir putin": {
+        "label_0": 99,
+        "label_1": 2,
+        "total": 101,
+        "purity": 0.98
+      }
+    },
+    "end": {
+      "said in a statement": {
+        "label_0": 245,
+        "label_1": 1,
+        "total": 246,
+        "purity": 0.996
+      },
+      "contributor for breitbart texas": {
+        "label_0": 130,
+        "label_1": 1,
+        "total": 131,
+        "purity": 0.992
+      },
+      "last night s briefing": {
+        "label_0": 118,
+        "label_1": 0,
+        "total": 118,
+        "purity": 1.0
+      },
+      "for armed american radio": {
+        "label_0": 105,
+        "label_1": 0,
+        "total": 105,
+        "purity": 1.0
+      },
+      "news media in 2016": {
+        "label_0": 101,
+        "label_1": 0,
+        "total": 101,
+        "purity": 1.0
+      },
+      "reporter for breitbart tech": {
+        "label_0": 84,
+        "label_1": 0,
+        "total": 84,
+        "purity": 1.0
+      },
+      "! ! donate !": {
+        "label_0": 0,
+        "label_1": 67,
+        "total": 67,
+        "purity": 1.0
+      },
+      "fight liberal media bias": {
+        "label_0": 0,
+        "label_1": 67,
+        "total": 67,
+        "purity": 1.0
+      },
+      "role in this coverage": {
+        "label_0": 66,
+        "label_1": 0,
+        "total": 66,
+        "purity": 1.0
+      },
+      "read more daily caller": {
+        "label_0": 0,
+        "label_1": 64,
+        "total": 64,
+        "purity": 1.0
+      },
+      "entire article click link": {
+        "label_0": 0,
+        "label_1": 59,
+        "total": 59,
+        "purity": 1.0
+      },
+      "speech and online censorship": {
+        "label_0": 58,
+        "label_1": 0,
+        "total": 58,
+        "purity": 1.0
+      }
+    }
+  }
+}
