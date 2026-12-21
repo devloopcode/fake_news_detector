@@ -58,3 +58,24 @@ def test_fit_score_row() -> None:
     row = ex.fit_score(ex.build_classifier("logreg", 0.1), X, [0] * 20 + [1] * 20,
                        X, [0] * 20 + [1] * 20, NAMES)
     assert row["macro_f1"] == 1.0 and set(row) >= {"recall_real", "recall_fake", "fit_s"}
+
+
+def test_model_texts_matches_step3_layout() -> None:
+    from fake_news.preprocess import PreprocessOptions
+
+    data = pd.DataFrame({"row_id": [5, 3]}, index=[10, 11])
+    deleaked = pd.DataFrame({"row_id": [3, 5], "title_deleaked": ["Geese Were", None],
+                             "text_deleaked": ["Running fast!", "Hello World"]})
+    out = ex.model_texts(data, deleaked, PreprocessOptions(lemmatize=True))
+    assert list(out.index) == [10, 11]
+    assert out[10] == "hello world"
+    assert out[11] == "goose were run fast !"  # short words like "were" are not lemmatized
+
+
+def test_chosen_config_round_trip() -> None:
+    from fake_news.config import load_config
+
+    cfg = load_config()
+    assert ex.chosen_options(cfg).lemmatize is True
+    pipe = ex.build_chosen_pipeline(cfg)
+    assert pipe.named_steps["clf"].C == pytest.approx(1 / float(cfg.raw["model"]["alpha"]))

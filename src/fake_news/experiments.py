@@ -126,3 +126,37 @@ def build_pipeline(features: str, classifier: str, alpha: float, seed: int = 42)
         raise ValueError(f"unknown features: {features}")
     return Pipeline([("features", FEATURES[features]()),
                      ("clf", build_classifier(classifier, alpha, seed))])
+
+
+def model_texts(data: pd.DataFrame, deleaked: pd.DataFrame, options: Any) -> pd.Series:
+    """Model input built from the de-leaked title/text with the given normalization options.
+
+    Args:
+        data: Rows to build (needs ``row_id``); the result is aligned with its index.
+        deleaked: ``data/interim/deleaked.parquet`` (``row_id``, ``title_deleaked``, ``text_deleaked``).
+        options: A ``fake_news.preprocess.PreprocessOptions``.
+
+    Same layout as ``content_clean`` in step 3: normalized title + " " + normalized text.
+    """
+    from fake_news.preprocess import normalize
+
+    d = deleaked.set_index("row_id").reindex(data["row_id"])
+    title = d["title_deleaked"].fillna("").map(lambda s: normalize(s, options))
+    text = d["text_deleaked"].fillna("").map(lambda s: normalize(s, options))
+    out = (title + " " + text).str.strip()
+    out.index = data.index
+    return out.rename("model_text")
+
+
+def chosen_options(cfg: Any) -> Any:
+    """``PreprocessOptions`` for the chosen model: ``preprocess`` + ``model.text_options``."""
+    from fake_news.preprocess import PreprocessOptions
+
+    base = PreprocessOptions.from_dict(cfg.raw["preprocess"]).__dict__
+    return PreprocessOptions(**{**base, **(cfg.raw["model"].get("text_options") or {})})
+
+
+def build_chosen_pipeline(cfg: Any) -> Pipeline:
+    """The step-6 choice from ``configs/config.yaml`` (``model:`` section) as a Pipeline."""
+    m = cfg.raw["model"]
+    return build_pipeline(m["features"], m["classifier"], float(m["alpha"]), cfg.seed)

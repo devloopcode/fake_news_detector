@@ -66,6 +66,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 3. Cleaning & preprocessing | `notebooks/03_cleaning.ipynb` | [docs/step_03_cleaning.md](docs/step_03_cleaning.md) |
 | 4. Row filtering & splits | `notebooks/04_split.ipynb` | [docs/step_04_split.md](docs/step_04_split.md) |
 | 5. Baseline (TF-IDF + logistic regression) | `notebooks/05_baseline.ipynb` | [docs/step_05_baseline.md](docs/step_05_baseline.md) |
+| 6. Model selection | `notebooks/06_model_selection.ipynb` | [docs/step_06_model_selection.md](docs/step_06_model_selection.md) |
 
 More rows are added as the steps are completed.
 
@@ -97,6 +98,11 @@ Validation scores (test sets are used once, at the end). Main metric: macro-F1.
 | TF-IDF + logistic regression (step 5) | random val | 0.9382 | 0.9373 |
 | TF-IDF + logistic regression (step 5) | source val (same sources as train) | 0.9402 | 0.9383 |
 | *Same model without de-leaking (reference only)* | random val | 0.9550 | 0.9543 |
+| **Linear SVM, word 1-2, lemmatized, alpha 0.1 (step 6, chosen)** | random val | 0.9592 | 0.9586 |
+
+Cross-source validation (step 6: trained on Reuters + "other" fake, validated on unseen outlets):
+the chosen model ranks well (ROC-AUC 0.850) but calls 79% of real articles from unseen outlets
+"fake" (macro-F1 0.505). In this dataset, "real vs fake" is largely "which kind of outlet".
 
 ## Documentation
 

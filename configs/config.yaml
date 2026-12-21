@@ -61,3 +61,12 @@ baseline:
     alpha: 1.0            # regularization strength (scikit-learn 1.10: alpha = 1/C)
     solver: lbfgs         # set explicitly: "auto" may change between versions
     max_iter: 2000
+
+model:
+  # Chosen in step 6 (validation only; see docs/step_06_model_selection.md).
+  # Text = de-leaked text normalized with the `preprocess` options plus these overrides.
+  text_options:
+    lemmatize: true
+  features: word 1-2       # a key of fake_news.experiments.FEATURES
+  classifier: linear_svm   # LinearSVC(C = 1 / alpha)
+  alpha: 0.1
