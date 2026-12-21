@@ -39,6 +39,13 @@ preprocess:
   processed_file: clean.parquet
 
 split:
-  # Filled in and used in step 4.
+  # Step 4. Shares of the rows kept after filtering (R1-R4 + step-3 duplicates).
   test_size: 0.15
   val_size: 0.15
+  # Texts with Jaccard >= this on content_clean (MinHash) form a group that always
+  # stays in one split. Looser than the 0.8 used for dropping copies in step 2.
+  group_threshold: 0.5
+  # Harder test set: whole pseudo-sources never seen in training
+  # (see fake_news.split.SOURCE_RULES). One real-class pair and one fake-class source.
+  source_test_groups: [nyt, breitbart, featured_image]
+  splits_file: splits.parquet

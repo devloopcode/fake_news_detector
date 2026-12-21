@@ -1,0 +1,159 @@
+{
+  "drops": {
+    "blank_text": {
+      "real": 1,
+      "fake": 782,
+      "total": 783
+    },
+    "non_english": {
+      "real": 3,
+      "fake": 563,
+      "total": 566
+    },
+    "mixed_label_group": {
+      "real": 7,
+      "fake": 13,
+      "total": 20
+    },
+    "near_dup_copy": {
+      "real": 719,
+      "fake": 8938,
+      "total": 9657
+    },
+    "empty_after_cleaning": {
+      "real": 0,
+      "fake": 6,
+      "total": 6
+    },
+    "exact_dup_after_cleaning": {
+      "real": 0,
+      "fake": 1,
+      "total": 1
+    },
+    "kept": {
+      "real": 34298,
+      "fake": 26803,
+      "total": 61101
+    }
+  },
+  "rows_kept": 61101,
+  "class_balance_kept": {
+    "real": 34298,
+    "fake": 26803
+  },
+  "split_groups": {
+    "threshold": 0.5,
+    "n_groups": 60515,
+    "groups_2plus": 449,
+    "texts_in_groups_2plus": 1035,
+    "largest": 20,
+    "mixed_label_groups": 20
+  },
+  "random_split": {
+    "train": {
+      "real": 23998,
+      "fake": 18769,
+      "rows": 42767,
+      "% of rows": 69.99,
+      "% real": 56.11,
+      "% fake": 43.89
+    },
+    "val": {
+      "real": 5147,
+      "fake": 4016,
+      "rows": 9163,
+      "% of rows": 15.0,
+      "% real": 56.17,
+      "% fake": 43.83
+    },
+    "test": {
+      "real": 5153,
+      "fake": 4018,
+      "rows": 9171,
+      "% of rows": 15.01,
+      "% real": 56.19,
+      "% fake": 43.81
+    }
+  },
+  "source_groups": {
+    "21wire": {
+      "fake": 746,
+      "real": 0,
+      "total": 746
+    },
+    "breitbart": {
+      "fake": 1,
+      "real": 2329,
+      "total": 2330
+    },
+    "featured_image": {
+      "fake": 8836,
+      "real": 5,
+      "total": 8841
+    },
+    "nyt": {
+      "fake": 0,
+      "real": 6221,
+      "total": 6221
+    },
+    "other": {
+      "fake": 13821,
+      "real": 5004,
+      "total": 18825
+    },
+    "reuters": {
+      "fake": 12,
+      "real": 20737,
+      "total": 20749
+    },
+    "title_tag": {
+      "fake": 3387,
+      "real": 2,
+      "total": 3389
+    },
+    "total": {
+      "fake": 26803,
+      "real": 34298,
+      "total": 61101
+    }
+  },
+  "source_test_groups": [
+    "nyt",
+    "breitbart",
+    "featured_image"
+  ],
+  "source_split": {
+    "train": {
+      "real": 21882,
+      "fake": 15279,
+      "rows": 37161,
+      "% of rows": 60.82,
+      "% real": 58.88,
+      "% fake": 41.12
+    },
+    "val": {
+      "real": 3861,
+      "fake": 2679,
+      "rows": 6540,
+      "% of rows": 10.7,
+      "% real": 59.04,
+      "% fake": 40.96
+    },
+    "test": {
+      "real": 8555,
+      "fake": 8837,
+      "rows": 17392,
+      "% of rows": 28.46,
+      "% real": 49.19,
+      "% fake": 50.81
+    },
+    "excluded": {
+      "real": 0,
+      "fake": 8,
+      "rows": 8,
+      "% of rows": 0.01,
+      "% real": 0.0,
+      "% fake": 100.0
+    }
+  }
+}

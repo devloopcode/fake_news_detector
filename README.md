@@ -64,6 +64,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 1. Data inspection | `notebooks/01_data_exploration.ipynb` | [docs/step_01_data_exploration.md](docs/step_01_data_exploration.md) |
 | 2. Leakage audit | `notebooks/02_leakage_audit.ipynb` | [docs/step_02_leakage_audit.md](docs/step_02_leakage_audit.md) |
 | 3. Cleaning & preprocessing | `notebooks/03_cleaning.ipynb` | [docs/step_03_cleaning.md](docs/step_03_cleaning.md) |
+| 4. Row filtering & splits | `notebooks/04_split.ipynb` | [docs/step_04_split.md](docs/step_04_split.md) |
 
 More rows are added as the steps are completed.
 
