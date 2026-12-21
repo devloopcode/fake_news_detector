@@ -5,6 +5,7 @@ New terms are added at each step (the step number is in brackets).
 
 | Term | Definition |
 |------|------------|
+| **Ablation** [7] | Removing part of a model or its input (here, a group of features), retraining, and measuring the drop, to see how much the model relies on it. |
 | **Baseline model** [5] | A simple reference model. A new model is only worth its complexity if it clearly beats the baseline. |
 | **Bigram / n-gram** [5] | A sequence of n consecutive tokens: `new york` is a bigram (n = 2). |
 | **Boilerplate** [2] | Text repeated across many documents by the publishing system (datelines, photo credits, sign-offs), not by the story. |
@@ -13,7 +14,9 @@ New terms are added at each step (the step number is in brackets).
 | **Config file** [0] | A file (here YAML) that holds settings such as paths, seed and hyperparameters, so code does not hard-code them. |
 | **Conflicting duplicate** [1] | The same text appearing with different labels: a sign of label noise. |
 | **Confusion matrix** [5] | A table of true vs predicted classes: correct predictions on the diagonal, the two kinds of error off it. |
+| **Contribution (of a feature)** [7] | In a linear model, weight × feature value for one example. The contributions plus the bias add up exactly to the score. |
 | **Corpus** [1] | A collection of texts used for analysis or training. |
+| **Counterfactual test** [7] | Changing one thing in an input (e.g. removing `!`) and checking whether the prediction changes. |
 | **Coverage (of a pattern)** [2] | The number or share of documents in which a pattern appears. |
 | **Cross-source validation** [6] | Validating on articles from sources the model was not trained on, to estimate how well it transfers to new outlets. |
 | **Data leakage** [0] | When information that would not be available in real use (or that reveals the answer) sneaks into training, so scores look better than they really are. Studied in step 2. |
@@ -24,6 +27,7 @@ New terms are added at each step (the step number is in brackets).
 | **Document** [1] | One text in a corpus (here, one article). |
 | **Dummy classifier** [5] | A model that ignores the input (always the most frequent class, or random guesses). It gives the floor any real model must beat. |
 | **EDA (Exploratory Data Analysis)** [1] | Inspecting data with counts, tables and charts before modelling. |
+| **Error slice** [7] | A subset of the data (a source, a length range) on which errors are counted separately, to find where a model fails. |
 | **Exact duplicate** [1] | A text that appears more than once, character for character. |
 | **F1 score** [5] | The harmonic mean of precision and recall: high only when both are high. |
 | **Grouped split** [4] | A split that assigns whole groups of related rows to one side, so related rows never appear in both train and test. |
@@ -50,11 +54,13 @@ New terms are added at each step (the step number is in brackets).
 | **Purity (of a pattern)** [2] | Among documents containing a pattern, the share that belong to its majority class. |
 | **Random seed** [0] | A starting number for a random number generator. The same seed gives the same "random" sequence, which makes results reproducible. |
 | **Recall** [5] | Of the articles that really belong to a class, the share the model found. |
+| **Redundant features** [7] | Different features carrying the same information, so removing some of them barely changes the model. |
 | **Regular expression (regex)** [3] | A pattern language for finding text, e.g. `\(Reuters\)` matches the literal `(Reuters)`. |
 | **Regularization** [5] | A penalty on large weights that keeps a model simpler, to reduce overfitting. In scikit-learn 1.10 its strength is `alpha` (= 1/C). |
 | **Reproducibility** [0] | Being able to rerun the project and get exactly the same numbers. |
 | **ROC-AUC** [5] | The probability that the model scores a random positive example higher than a random negative one (0.5 = chance, 1 = perfect ranking). |
 | **Selection bias (optimistic validation)** [6] | After trying many settings, the best validation score is a bit too high, because the winner was partly chosen by luck. |
+| **SHAP / LIME** [7] | Tools that estimate each feature's contribution to a prediction for models that are not linear. |
 | **Shingle** [2] | An overlapping sequence of k words (or characters) from a text, used to compare texts as sets. |
 | **Shortcut / spurious feature** [1] | A pattern that predicts the label in this dataset but is not what we want the model to learn (e.g. `(Reuters)`). |
 | **Smoke test** [0] | A minimal test that checks the basics work (the package imports, libraries are installed) before testing real logic. |

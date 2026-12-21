@@ -45,3 +45,6 @@ Every important choice, in order. Newest at the bottom.
 | 2026-12-21 | 6 | Chosen: lemmatized text, word 1-2 TF-IDF, linear SVM, alpha 0.1 (C = 10); stored in `config.yaml` `model:` | Rule outcome. Tied within noise (±0.002) with the default text; +2.1 pts R macro-F1 and +3.8 pts X ROC-AUC over the step-5 baseline. |
 | 2026-12-21 | 6 | Model text rebuilt from `deleaked.parquet` (`experiments.model_texts`) instead of changing `preprocess.lemmatize` | Keeps the step 3–4 outputs and splits unchanged. |
 | 2026-12-21 | 6 | One feature matrix in memory at a time | The first run ran out of memory on the 8 GB laptop. |
+| 2026-12-21 | 7 | Analysed the chosen model with 4 hand-made feature groups (source traces, wire style, web style, topic and time) and ablation (drop columns, refit) on R and X | Readable and testable; measures reliance, not just weight size. |
+| 2026-12-21 | 7 | **Did not** add the newly found attribution traces (`Read more: X`, `Source: X`, `via X`, `https: .`, share counters) to step 3 | Worth 0.44 pts R macro-F1 / 0.87 pts X ROC-AUC; some are content ("via FOX News"); another re-run of steps 3–6 wouldn't change any conclusion. Documented as a known residual. |
+| 2026-12-21 | 7 | Wire stories re-posted by "fake" sites are reported as label noise, not relabelled | They follow from source-based labelling; articles can't be verified here. |

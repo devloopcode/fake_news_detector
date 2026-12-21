@@ -1,0 +1,614 @@
+{
+  "model": {
+    "text_options": {
+      "lemmatize": true
+    },
+    "features": "word 1-2",
+    "classifier": "linear_svm",
+    "alpha": 0.1
+  },
+  "random_val": {
+    "macro_f1": 0.9585988937095813,
+    "accuracy": 0.9591836734693877,
+    "roc_auc": 0.992335447407959
+  },
+  "top_features": {
+    "toward_0": [
+      "president donald",
+      "say",
+      "http",
+      "say on",
+      "for breitbart",
+      "breitbart",
+      "thursday",
+      "2017",
+      "on",
+      "its",
+      "on tuesday",
+      "on monday",
+      "on friday",
+      "u",
+      "say in",
+      "on wednesday",
+      "on thursday",
+      "friday",
+      "milo",
+      "wednesday",
+      "in 2016",
+      "more here",
+      "sunday on",
+      "s president",
+      "u s",
+      "tuesday",
+      "breitbart texas",
+      "mr",
+      "sunday",
+      "tell reuters",
+      "he say",
+      "percent",
+      "add",
+      "in a",
+      "say the",
+      "2017 the",
+      "ms",
+      "reuters",
+      "president",
+      "more from"
+    ],
+    "weight_0": [
+      -6.97,
+      -6.964,
+      -5.174,
+      -4.579,
+      -3.809,
+      -3.244,
+      -3.189,
+      -3.161,
+      -3.077,
+      -2.824,
+      -2.819,
+      -2.767,
+      -2.751,
+      -2.748,
+      -2.746,
+      -2.741,
+      -2.695,
+      -2.663,
+      -2.659,
+      -2.645,
+      -2.641,
+      -2.56,
+      -2.442,
+      -2.432,
+      -2.423,
+      -2.372,
+      -2.371,
+      -2.349,
+      -2.344,
+      -2.334,
+      -2.282,
+      -2.274,
+      -2.21,
+      -2.091,
+      -2.066,
+      -2.029,
+      -2.021,
+      -2.007,
+      -1.973,
+      -1.964
+    ],
+    "group_0": [
+      "",
+      "wire style",
+      "source traces",
+      "wire style",
+      "source traces",
+      "source traces",
+      "wire style",
+      "topic and time",
+      "",
+      "",
+      "wire style",
+      "wire style",
+      "wire style",
+      "",
+      "wire style",
+      "wire style",
+      "wire style",
+      "wire style",
+      "topic and time",
+      "wire style",
+      "topic and time",
+      "source traces",
+      "wire style",
+      "",
+      "wire style",
+      "wire style",
+      "source traces",
+      "wire style",
+      "wire style",
+      "source traces",
+      "wire style",
+      "wire style",
+      "wire style",
+      "",
+      "wire style",
+      "topic and time",
+      "wire style",
+      "source traces",
+      "",
+      "source traces"
+    ],
+    "toward_1": [
+      "via",
+      "read more",
+      "!",
+      "october",
+      "2016",
+      "the us",
+      "0",
+      "via breitbart",
+      "watch",
+      "just",
+      "hillary",
+      "?",
+      "november",
+      "this",
+      "source",
+      "anti",
+      "for entire",
+      "entire story",
+      "t",
+      "us",
+      "below",
+      "break",
+      "year old",
+      "obama",
+      "read",
+      "snip",
+      "here s",
+      "trump",
+      "america",
+      "hillary s",
+      "wfb",
+      "non",
+      "nyp",
+      "rt",
+      "0 0",
+      "on october",
+      "self",
+      "print",
+      "today",
+      "entire"
+    ],
+    "weight_1": [
+      11.59,
+      6.563,
+      6.104,
+      4.534,
+      3.825,
+      3.719,
+      3.678,
+      3.529,
+      3.335,
+      3.287,
+      3.223,
+      3.187,
+      3.177,
+      3.164,
+      3.129,
+      3.064,
+      3.055,
+      2.976,
+      2.953,
+      2.76,
+      2.696,
+      2.691,
+      2.556,
+      2.489,
+      2.426,
+      2.308,
+      2.149,
+      2.145,
+      2.04,
+      2.02,
+      2.015,
+      2.014,
+      1.936,
+      1.933,
+      1.902,
+      1.857,
+      1.855,
+      1.854,
+      1.846,
+      1.831
+    ],
+    "group_1": [
+      "source traces",
+      "source traces",
+      "web style",
+      "topic and time",
+      "topic and time",
+      "",
+      "",
+      "source traces",
+      "web style",
+      "web style",
+      "topic and time",
+      "web style",
+      "topic and time",
+      "web style",
+      "source traces",
+      "web style",
+      "source traces",
+      "source traces",
+      "web style",
+      "",
+      "web style",
+      "",
+      "",
+      "topic and time",
+      "",
+      "source traces",
+      "web style",
+      "topic and time",
+      "topic and time",
+      "topic and time",
+      "source traces",
+      "",
+      "source traces",
+      "source traces",
+      "source traces",
+      "topic and time",
+      "",
+      "source traces",
+      "",
+      "source traces"
+    ]
+  },
+  "top300_by_group": {
+    "fake": {
+      "(other)": 105,
+      "source traces": 18,
+      "topic and time": 18,
+      "web style": 17,
+      "wire style": 0,
+      "total": 158
+    },
+    "real": {
+      "(other)": 86,
+      "source traces": 11,
+      "topic and time": 8,
+      "web style": 2,
+      "wire style": 35,
+      "total": 142
+    },
+    "total": {
+      "(other)": 191,
+      "source traces": 29,
+      "topic and time": 26,
+      "web style": 19,
+      "wire style": 35,
+      "total": 300
+    }
+  },
+  "feature_groups": {
+    "source traces": {
+      "tokens": [
+        "via",
+        "http",
+        "https",
+        "source",
+        "snip",
+        "reuters",
+        "breitbart",
+        "wfb",
+        "nyp",
+        "rt",
+        "print",
+        "entire"
+      ],
+      "phrases": [
+        "read more",
+        "more here",
+        "more from",
+        "0 0"
+      ]
+    },
+    "wire style": {
+      "tokens": [
+        "say",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "mr",
+        "ms",
+        "percent",
+        "add"
+      ],
+      "phrases": [
+        "u s"
+      ]
+    },
+    "web style": {
+      "tokens": [
+        "!",
+        "?",
+        "watch",
+        "just",
+        "this",
+        "t",
+        "below",
+        "anti"
+      ],
+      "phrases": [
+        "here s"
+      ]
+    },
+    "topic and time": {
+      "tokens": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "october",
+        "november",
+        "hillary",
+        "clinton",
+        "obama",
+        "trump",
+        "milo",
+        "america"
+      ],
+      "phrases": []
+    }
+  },
+  "ablation": [
+    {
+      "removed": "none",
+      "features removed": 0,
+      "macro_f1 R": 0.9585988937095813,
+      "\u0394 macro_f1 R": 0.0,
+      "roc_auc X": 0.8502587872664442,
+      "\u0394 roc_auc X": 0.0,
+      "macro_f1 X": 0.5048730042060008,
+      "recall_real X": 0.2069241544926956
+    },
+    {
+      "removed": "source traces",
+      "features removed": 2192,
+      "macro_f1 R": 0.954236355562879,
+      "\u0394 macro_f1 R": -0.004362538146702288,
+      "roc_auc X": 0.8415633062361448,
+      "\u0394 roc_auc X": -0.008695481030299379,
+      "macro_f1 X": 0.4960173520254191,
+      "recall_real X": 0.19711827096257756
+    },
+    {
+      "removed": "wire style",
+      "features removed": 15937,
+      "macro_f1 R": 0.9576725512989042,
+      "\u0394 macro_f1 R": -0.0009263424106771279,
+      "roc_auc X": 0.8305246889814935,
+      "\u0394 roc_auc X": -0.019734098284950763,
+      "macro_f1 X": 0.5143461592479763,
+      "recall_real X": 0.22093255953572144
+    },
+    {
+      "removed": "web style",
+      "features removed": 15463,
+      "macro_f1 R": 0.9553827640906434,
+      "\u0394 macro_f1 R": -0.003216129618937913,
+      "roc_auc X": 0.8230490179737618,
+      "\u0394 roc_auc X": -0.027209769292682373,
+      "macro_f1 X": 0.4978446683401284,
+      "recall_real X": 0.1991194716830098
+    },
+    {
+      "removed": "topic and time",
+      "features removed": 11948,
+      "macro_f1 R": 0.9565855950894856,
+      "\u0394 macro_f1 R": -0.0020132986200956937,
+      "roc_auc X": 0.8432265176211964,
+      "\u0394 roc_auc X": -0.007032269645247835,
+      "macro_f1 X": 0.4980106916979929,
+      "recall_real X": 0.19931959175505304
+    },
+    {
+      "removed": "all four groups",
+      "features removed": 45135,
+      "macro_f1 R": 0.9463616778272572,
+      "\u0394 macro_f1 R": -0.01223721588232407,
+      "roc_auc X": 0.773225483231768,
+      "\u0394 roc_auc X": -0.07703330403467623,
+      "macro_f1 X": 0.49809276702356675,
+      "recall_real X": 0.20192115269161498
+    }
+  ],
+  "errors_by_source": [
+    {
+      "source_group": "21wire",
+      "label": "fake",
+      "rows": 101,
+      "errors": 6,
+      "error rate": 0.0594
+    },
+    {
+      "source_group": "breitbart",
+      "label": "real",
+      "rows": 354,
+      "errors": 76,
+      "error rate": 0.2147
+    },
+    {
+      "source_group": "featured_image",
+      "label": "real",
+      "rows": 2,
+      "errors": 1,
+      "error rate": 0.5
+    },
+    {
+      "source_group": "featured_image",
+      "label": "fake",
+      "rows": 1402,
+      "errors": 19,
+      "error rate": 0.0136
+    },
+    {
+      "source_group": "nyt",
+      "label": "real",
+      "rows": 948,
+      "errors": 9,
+      "error rate": 0.0095
+    },
+    {
+      "source_group": "other",
+      "label": "real",
+      "rows": 725,
+      "errors": 108,
+      "error rate": 0.149
+    },
+    {
+      "source_group": "other",
+      "label": "fake",
+      "rows": 2005,
+      "errors": 124,
+      "error rate": 0.0618
+    },
+    {
+      "source_group": "reuters",
+      "label": "real",
+      "rows": 3118,
+      "errors": 14,
+      "error rate": 0.0045
+    },
+    {
+      "source_group": "reuters",
+      "label": "fake",
+      "rows": 3,
+      "errors": 2,
+      "error rate": 0.6667
+    },
+    {
+      "source_group": "title_tag",
+      "label": "fake",
+      "rows": 505,
+      "errors": 15,
+      "error rate": 0.0297
+    }
+  ],
+  "errors_by_length": [
+    {
+      "length": "<100",
+      "rows": 835,
+      "errors": 18,
+      "error rate": 0.0216
+    },
+    {
+      "length": "100-299",
+      "rows": 1888,
+      "errors": 89,
+      "error rate": 0.0471
+    },
+    {
+      "length": "300-599",
+      "rows": 3635,
+      "errors": 152,
+      "error rate": 0.0418
+    },
+    {
+      "length": "600-999",
+      "rows": 1652,
+      "errors": 70,
+      "error rate": 0.0424
+    },
+    {
+      "length": "1000+",
+      "rows": 1153,
+      "errors": 45,
+      "error rate": 0.039
+    }
+  ],
+  "confident_errors": {
+    "false_positives": [
+      {
+        "row_id": 36062,
+        "source_group": "breitbart",
+        "title_clean": "msnbc anchor asks if trump trying to provoke a domestic terror attack for his own gain",
+        "score": 1.357
+      },
+      {
+        "row_id": 72097,
+        "source_group": "other",
+        "title_clean": "dem operative who oversaw trump rally agitators visited white house 342 times",
+        "score": 1.307
+      },
+      {
+        "row_id": 15917,
+        "source_group": "other",
+        "title_clean": "fox news has no shame easily duped wingnuts spout phony science and climate change lies",
+        "score": 1.082
+      },
+      {
+        "row_id": 41693,
+        "source_group": "breitbart",
+        "title_clean": "watch wisconsin athletic official prevents siblings from hugging after high school championship game",
+        "score": 1.064
+      },
+      {
+        "row_id": 47837,
+        "source_group": "other",
+        "title_clean": "hillary will never survive the trump onslaught it s not fair but it makes her a weak nominee",
+        "score": 1.016
+      },
+      {
+        "row_id": 62443,
+        "source_group": "other",
+        "title_clean": "house gop smells victory in budget battle",
+        "score": 0.98
+      }
+    ],
+    "false_negatives": [
+      {
+        "row_id": 9234,
+        "source_group": "other",
+        "title_clean": "breaking republican majority house caves to obama narrowly passes tpa bill",
+        "score": -1.827
+      },
+      {
+        "row_id": 17536,
+        "source_group": "other",
+        "title_clean": "watch president trump channels successful developer days cuts ribbon to celebrate shocking number of regulation rollbacks businesses cheer !",
+        "score": -1.459
+      },
+      {
+        "row_id": 58966,
+        "source_group": "other",
+        "title_clean": "follow the money mexican giveaway of millions of flat screen tv s to the poor raises questions",
+        "score": -1.375
+      },
+      {
+        "row_id": 6004,
+        "source_group": "reuters",
+        "title_clean": "concert plus campaign clinton turns to celebrities in homestretch",
+        "score": -1.364
+      },
+      {
+        "row_id": 39238,
+        "source_group": "other",
+        "title_clean": "europe mounts historic challenge to google s domination of tech services",
+        "score": -1.217
+      },
+      {
+        "row_id": 43494,
+        "source_group": "title_tag",
+        "title_clean": "pro illegal advocate jorge ramos illegals are coming here for us",
+        "score": -1.079
+      }
+    ]
+  }
+}

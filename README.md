@@ -67,6 +67,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 4. Row filtering & splits | `notebooks/04_split.ipynb` | [docs/step_04_split.md](docs/step_04_split.md) |
 | 5. Baseline (TF-IDF + logistic regression) | `notebooks/05_baseline.ipynb` | [docs/step_05_baseline.md](docs/step_05_baseline.md) |
 | 6. Model selection | `notebooks/06_model_selection.ipynb` | [docs/step_06_model_selection.md](docs/step_06_model_selection.md) |
+| 7. Error analysis & feature inspection | `notebooks/07_error_analysis.ipynb` | [docs/step_07_error_analysis.md](docs/step_07_error_analysis.md) |
 
 More rows are added as the steps are completed.
 
@@ -103,6 +104,10 @@ Validation scores (test sets are used once, at the end). Main metric: macro-F1.
 Cross-source validation (step 6: trained on Reuters + "other" fake, validated on unseen outlets):
 the chosen model ranks well (ROC-AUC 0.850) but calls 79% of real articles from unseen outlets
 "fake" (macro-F1 0.505). In this dataset, "real vs fake" is largely "which kind of outlet".
+
+Where the chosen model fails (step 7, random validation): 0.4% errors on Reuters and 0.9% on NYT,
+but 21.5% on Breitbart and 14.9% on real articles from other outlets. Several confident "errors"
+are wire stories re-posted by "fake" sites (label noise from source-based labelling).
 
 ## Documentation
 
