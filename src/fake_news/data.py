@@ -41,14 +41,14 @@ def load_raw(cfg: Config | None = None, path: str | Path | None = None) -> pd.Da
 def load_modelling_data(cfg: Config | None = None) -> pd.DataFrame:
     """Cleaned text joined with the step-4 splits, **kept rows only**.
 
-    Returns ``clean.parquet`` columns plus ``source_group``, ``split_random`` and
+    Returns ``clean.parquet`` columns plus ``split_group``, ``source_group``, ``split_random`` and
     ``split_source``. Rows dropped in step 4 are not returned.
     """
     cfg = cfg or load_config()
     processed = cfg.paths["processed_dir"]
     clean = pd.read_parquet(processed / cfg.raw["preprocess"]["processed_file"])
     splits = pd.read_parquet(processed / cfg.split["splits_file"])
-    cols = ["row_id", "drop_reason", "source_group", "split_random", "split_source"]
+    cols = ["row_id", "drop_reason", "split_group", "source_group", "split_random", "split_source"]
     data = clean.merge(splits[cols], on="row_id", how="inner", validate="one_to_one")
     data = data[data["drop_reason"].eq("")].drop(columns="drop_reason")
     return data.reset_index(drop=True)

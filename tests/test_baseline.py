@@ -71,6 +71,7 @@ def test_load_modelling_data_keeps_only_kept_rows(tmp_path: Path) -> None:
                   "content_clean": ["a", "b", "c"]}).to_parquet(tmp_path / "c.parquet")
     pd.DataFrame({"row_id": [0, 1, 2], "label": [0, 1, 1],
                   "drop_reason": ["", "blank_text", ""], "source_group": ["nyt", "", "other"],
+                  "split_group": [0, -1, 2],
                   "split_random": ["train", "", "test"], "split_source": ["test", "", "train"],
                   }).to_parquet(tmp_path / "s.parquet")
     cfg = Config(seed=1, root=tmp_path, paths={"processed_dir": tmp_path},
