@@ -1,0 +1,5 @@
+# Step 8 (Google Colab, GPU). Colab already provides torch, numpy, pandas, scikit-learn,
+# pyarrow and PyYAML; installing a different torch would waste minutes and can break CUDA.
+# Tested locally with torch==2.16.0 (CPU smoke test in tests/test_transformer.py).
+transformers==5.27.1
+accelerate==1.16.0

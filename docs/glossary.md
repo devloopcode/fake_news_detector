@@ -6,10 +6,12 @@ New terms are added at each step (the step number is in brackets).
 | Term | Definition |
 |------|------------|
 | **Ablation** [7] | Removing part of a model or its input (here, a group of features), retraining, and measuring the drop, to see how much the model relies on it. |
+| **Attention** [8] | The transformer mechanism where each token weighs every other token to build its representation in context. |
 | **Baseline model** [5] | A simple reference model. A new model is only worth its complexity if it clearly beats the baseline. |
 | **Bigram / n-gram** [5] | A sequence of n consecutive tokens: `new york` is a bigram (n = 2). |
 | **Boilerplate** [2] | Text repeated across many documents by the publishing system (datelines, photo credits, sign-offs), not by the story. |
 | **Character n-gram** [1] | A sequence of n consecutive characters, e.g. `"ing"` is a character 3-gram. |
+| **Checkpoint** [8] | A saved snapshot of a model during training (weights, optimizer, progress), used to resume after an interruption. |
 | **Class balance** [1] | How many examples each label has. Strong imbalance makes accuracy misleading. |
 | **Config file** [0] | A file (here YAML) that holds settings such as paths, seed and hyperparameters, so code does not hard-code them. |
 | **Conflicting duplicate** [1] | The same text appearing with different labels: a sign of label noise. |
@@ -27,9 +29,11 @@ New terms are added at each step (the step number is in brackets).
 | **Document** [1] | One text in a corpus (here, one article). |
 | **Dummy classifier** [5] | A model that ignores the input (always the most frequent class, or random guesses). It gives the floor any real model must beat. |
 | **EDA (Exploratory Data Analysis)** [1] | Inspecting data with counts, tables and charts before modelling. |
+| **Epoch** [8] | One full pass over the training data. |
 | **Error slice** [7] | A subset of the data (a source, a length range) on which errors are counted separately, to find where a model fails. |
 | **Exact duplicate** [1] | A text that appears more than once, character for character. |
 | **F1 score** [5] | The harmonic mean of precision and recall: high only when both are high. |
+| **Fine-tuning** [8] | Continuing to train a pretrained model on a specific labelled task, usually with a small learning rate. |
 | **Grouped split** [4] | A split that assigns whole groups of related rows to one side, so related rows never appear in both train and test. |
 | **Held-out set** [4] | Data kept out of training to measure performance (validation or test). |
 | **Hyperparameter** [6] | A setting chosen before training (e.g. `alpha`, n-gram range), as opposed to the weights the model learns. |
@@ -44,6 +48,7 @@ New terms are added at each step (the step number is in brackets).
 | **LSH (Locality-Sensitive Hashing)** [2] | Hashing that puts similar items in the same bucket, so near-duplicates are found without comparing every pair. |
 | **Macro-F1** [4] | The average of the F1 scores of each class, so the smaller class counts as much as the larger one. |
 | **MinHash** [2] | A short signature of a set whose matching positions estimate the Jaccard similarity between two sets. |
+| **Mixed precision (fp16)** [8] | Training with most computations in 16-bit floats: faster on GPUs, with negligible loss of accuracy. |
 | **Model selection** [6] | Comparing configurations on validation data and choosing one, without using the test set. |
 | **Naive Bayes (complement)** [6] | A fast probabilistic classifier that treats words as independent; the complement variant is tuned for text. |
 | **Near-duplicate** [1] | Texts that are almost identical (e.g. same article, different headline). |
@@ -51,6 +56,7 @@ New terms are added at each step (the step number is in brackets).
 | **Overfitting** [5] | When a model fits its training data much better than new data, because it memorized details that don't generalize. |
 | **Parquet** [3] | A compressed, column-based file format. It keeps column types and loads much faster than CSV. |
 | **Precision** [5] | Of the articles predicted as a class, the share that really belong to it. |
+| **Pretraining** [8] | Training a model on a large general corpus (e.g. predicting masked words) before adapting it to a task. |
 | **Purity (of a pattern)** [2] | Among documents containing a pattern, the share that belong to its majority class. |
 | **Random seed** [0] | A starting number for a random number generator. The same seed gives the same "random" sequence, which makes results reproducible. |
 | **Recall** [5] | Of the articles that really belong to a class, the share the model found. |
@@ -69,9 +75,12 @@ New terms are added at each step (the step number is in brackets).
 | **Stemming** [3] | Cutting word endings by rules, without a dictionary: `studies` → `studi`. Cruder than lemmatization. |
 | **Stopwords** [3] | Very frequent function words (`the`, `and`, `of`) that are often removed before bag-of-words models. |
 | **Stratified split** [4] | A split that keeps the same class proportions in every part. |
+| **Subword tokenization (BPE)** [8] | Splitting text into pieces from a fixed vocabulary: common words stay whole, rare words are split into parts. |
 | **Test set** [0] | Data held back until the very end and used once to estimate real-world performance. Never used for choosing models. |
 | **TF-IDF** [5] | Term frequency × inverse document frequency: a word's weight grows with its count in the article and shrinks the more articles contain it. |
 | **Token** [1] | The basic unit of text a model processes, usually a word or sub-word. |
+| **Transformer** [8] | A neural network architecture built on attention layers that reads all tokens of a text together. |
+| **Truncation** [8] | Cutting an input to the model's maximum length (here, 256 tokens). |
 | **Union-find** [2] | A data structure that merges items into groups: if A~B and B~C, then A, B and C end up in one group. |
 | **Validation set** [0] | Data used to compare models and choose settings. It is separate from training data and from the test set. |
 | **Virtual environment** [0] | An isolated Python installation per project, so its package versions don't clash with other projects. |

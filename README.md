@@ -68,6 +68,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 5. Baseline (TF-IDF + logistic regression) | `notebooks/05_baseline.ipynb` | [docs/step_05_baseline.md](docs/step_05_baseline.md) |
 | 6. Model selection | `notebooks/06_model_selection.ipynb` | [docs/step_06_model_selection.md](docs/step_06_model_selection.md) |
 | 7. Error analysis & feature inspection | `notebooks/07_error_analysis.ipynb` | [docs/step_07_error_analysis.md](docs/step_07_error_analysis.md) |
+| 8. Transformer (Google Colab) | `notebooks/08_transformer.ipynb` | [docs/step_08_transformer.md](docs/step_08_transformer.md) |
 
 More rows are added as the steps are completed.
 

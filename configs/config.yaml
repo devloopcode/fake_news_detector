@@ -70,3 +70,16 @@ model:
   features: word 1-2       # a key of fake_news.experiments.FEATURES
   classifier: linear_svm   # LinearSVC(C = 1 / alpha)
   alpha: 0.1
+
+transformer:
+  # Step 8: fine-tuning on Google Colab (free T4 GPU). See notebooks/08_transformer.ipynb.
+  model_name: distilroberta-base  # 82M parameters, cased, trained on web + news text
+  max_length: 256         # tokens per article (title + text); about 210 words
+  max_words: 400          # pre-cut before tokenizing (speed); always longer than max_length
+  epochs: 2
+  learning_rate: 2.0e-5
+  batch_size: 16
+  warmup: 0.06            # share of steps with a rising learning rate
+  weight_decay: 0.01
+  eval_every: 0.25        # evaluate + checkpoint every quarter of training (= half an epoch)
+  drive_dir: /content/drive/MyDrive/fake_news   # Colab only: inputs and outputs on Google Drive
