@@ -5,11 +5,14 @@ New terms are added at each step (the step number is in brackets).
 
 | Term | Definition |
 |------|------------|
+| **Baseline model** [5] | A simple reference model. A new model is only worth its complexity if it clearly beats the baseline. |
+| **Bigram / n-gram** [5] | A sequence of n consecutive tokens: `new york` is a bigram (n = 2). |
 | **Boilerplate** [2] | Text repeated across many documents by the publishing system (datelines, photo credits, sign-offs), not by the story. |
 | **Character n-gram** [1] | A sequence of n consecutive characters, e.g. `"ing"` is a character 3-gram. |
 | **Class balance** [1] | How many examples each label has. Strong imbalance makes accuracy misleading. |
 | **Config file** [0] | A file (here YAML) that holds settings such as paths, seed and hyperparameters, so code does not hard-code them. |
 | **Conflicting duplicate** [1] | The same text appearing with different labels: a sign of label noise. |
+| **Confusion matrix** [5] | A table of true vs predicted classes: correct predictions on the diagonal, the two kinds of error off it. |
 | **Corpus** [1] | A collection of texts used for analysis or training. |
 | **Coverage (of a pattern)** [2] | The number or share of documents in which a pattern appears. |
 | **Data leakage** [0] | When information that would not be available in real use (or that reveals the answer) sneaks into training, so scores look better than they really are. Studied in step 2. |
@@ -18,8 +21,10 @@ New terms are added at each step (the step number is in brackets).
 | **De-leaking** [3] | Removing source fingerprints (tags, credits, sign-offs) from text so the model can't use them to guess the label. |
 | **Distribution shift** [4] | When the data a model sees in use differs from its training data (e.g. articles from new websites). |
 | **Document** [1] | One text in a corpus (here, one article). |
+| **Dummy classifier** [5] | A model that ignores the input (always the most frequent class, or random guesses). It gives the floor any real model must beat. |
 | **EDA (Exploratory Data Analysis)** [1] | Inspecting data with counts, tables and charts before modelling. |
 | **Exact duplicate** [1] | A text that appears more than once, character for character. |
+| **F1 score** [5] | The harmonic mean of precision and recall: high only when both are high. |
 | **Grouped split** [4] | A split that assigns whole groups of related rows to one side, so related rows never appear in both train and test. |
 | **Held-out set** [4] | Data kept out of training to measure performance (validation or test). |
 | **Jaccard similarity** [2] | Size of the intersection of two sets divided by the size of their union (0 = nothing shared, 1 = identical). |
@@ -27,17 +32,23 @@ New terms are added at each step (the step number is in brackets).
 | **Language identification** [1] | Automatically detecting which language a text is written in. |
 | **Lemmatization** [3] | Reducing a word to its dictionary form using a vocabulary: `running` → `run`, `geese` → `goose`. |
 | **Log scale** [1] | An axis where each step multiplies the value (1, 10, 100…), for heavy-tailed data. |
+| **Logistic regression** [5] | A linear model that adds up one weight per feature and turns the sum into a probability with the sigmoid function. |
 | **Lowercasing** [3] | Converting text to lower case so `Trump`, `TRUMP` and `trump` count as one word. |
 | **LSH (Locality-Sensitive Hashing)** [2] | Hashing that puts similar items in the same bucket, so near-duplicates are found without comparing every pair. |
 | **Macro-F1** [4] | The average of the F1 scores of each class, so the smaller class counts as much as the larger one. |
 | **MinHash** [2] | A short signature of a set whose matching positions estimate the Jaccard similarity between two sets. |
 | **Near-duplicate** [1] | Texts that are almost identical (e.g. same article, different headline). |
 | **Normalization (text)** [3] | Making equivalent text look the same: case, quotes, numbers, punctuation, whitespace. |
+| **Overfitting** [5] | When a model fits its training data much better than new data, because it memorized details that don't generalize. |
 | **Parquet** [3] | A compressed, column-based file format. It keeps column types and loads much faster than CSV. |
+| **Precision** [5] | Of the articles predicted as a class, the share that really belong to it. |
 | **Purity (of a pattern)** [2] | Among documents containing a pattern, the share that belong to its majority class. |
 | **Random seed** [0] | A starting number for a random number generator. The same seed gives the same "random" sequence, which makes results reproducible. |
+| **Recall** [5] | Of the articles that really belong to a class, the share the model found. |
 | **Regular expression (regex)** [3] | A pattern language for finding text, e.g. `\(Reuters\)` matches the literal `(Reuters)`. |
+| **Regularization** [5] | A penalty on large weights that keeps a model simpler, to reduce overfitting. In scikit-learn 1.10 its strength is `alpha` (= 1/C). |
 | **Reproducibility** [0] | Being able to rerun the project and get exactly the same numbers. |
+| **ROC-AUC** [5] | The probability that the model scores a random positive example higher than a random negative one (0.5 = chance, 1 = perfect ranking). |
 | **Shingle** [2] | An overlapping sequence of k words (or characters) from a text, used to compare texts as sets. |
 | **Shortcut / spurious feature** [1] | A pattern that predicts the label in this dataset but is not what we want the model to learn (e.g. `(Reuters)`). |
 | **Smoke test** [0] | A minimal test that checks the basics work (the package imports, libraries are installed) before testing real logic. |
@@ -47,6 +58,7 @@ New terms are added at each step (the step number is in brackets).
 | **Stopwords** [3] | Very frequent function words (`the`, `and`, `of`) that are often removed before bag-of-words models. |
 | **Stratified split** [4] | A split that keeps the same class proportions in every part. |
 | **Test set** [0] | Data held back until the very end and used once to estimate real-world performance. Never used for choosing models. |
+| **TF-IDF** [5] | Term frequency × inverse document frequency: a word's weight grows with its count in the article and shrinks the more articles contain it. |
 | **Token** [1] | The basic unit of text a model processes, usually a word or sub-word. |
 | **Union-find** [2] | A data structure that merges items into groups: if A~B and B~C, then A, B and C end up in one group. |
 | **Validation set** [0] | Data used to compare models and choose settings. It is separate from training data and from the test set. |

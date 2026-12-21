@@ -49,3 +49,15 @@ split:
   # (see fake_news.split.SOURCE_RULES). One real-class pair and one fake-class source.
   source_test_groups: [nyt, breitbart, featured_image]
   splits_file: splits.parquet
+
+baseline:
+  # Step 5: TF-IDF + logistic regression, default-ish settings (tuned in step 6).
+  tfidf:
+    ngram_range: [1, 2]   # words and word pairs
+    min_df: 3             # ignore n-grams seen in fewer than 3 training articles
+    max_df: 0.95          # ignore n-grams in more than 95% of articles
+    sublinear_tf: true    # use 1 + log(count) instead of the raw count
+  logreg:
+    alpha: 1.0            # regularization strength (scikit-learn 1.10: alpha = 1/C)
+    solver: lbfgs         # set explicitly: "auto" may change between versions
+    max_iter: 2000

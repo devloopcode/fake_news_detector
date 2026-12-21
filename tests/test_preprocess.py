@@ -187,3 +187,13 @@ def test_follow_signoff_takes_whole_sentence() -> None:
 
 def test_21wire_says_opening_removed() -> None:
     assert pp.remove_leakage("21st Century Wire says Amid the noise") == "Amid the noise"
+
+
+def test_spaced_domains_removed() -> None:
+    raw = "Talks went on pic. twitter. com/abc12 and more at nytimes. com. Or breitbart. com/news"
+    out = pp.tidy_whitespace(pp.remove_urls_emails_handles(raw))
+    for gone in ["pic", "twitter", "nytimes", "breitbart", "com"]:
+        assert gone not in out
+    # a new sentence starting with a capital is not a domain
+    keep = "He loves the internet. Net neutrality matters."
+    assert pp.remove_urls_emails_handles(keep) == keep

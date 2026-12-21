@@ -60,6 +60,9 @@ _URL = re.compile(
     r"(?i)https?://\S+|www\.\S+|bit\.ly/\S+|pic\.twitter\.com/\S+"
     r"|\b[\w-]+\.(?:com|org|net|tv|co\.uk)\b(?:/\S*)?"
 )
+# Real-class scrapers (NYT, Breitbart) stored domains with a space: "nytimes. com",
+# "pic. twitter. com/x". Lowercase TLD only, so "the internet. Net neutrality" is safe.
+_SPACED_DOMAIN = re.compile(r"\bpic\.\s?twitter(?:\.\s?com)?(?:/\S*)?|\b[\w-]+\.\s(?:com|org|net)\b(?:/\S*)?")
 _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.\s?[a-z]{2,})+")
 _HANDLE = re.compile(r"(?<![\w.])@\s?\w{2,}")
 
@@ -149,6 +152,7 @@ def remove_urls_emails_handles(text: str) -> str:
     """
     text = _EMAIL.sub(" ", text)
     text = _URL.sub(" ", text)
+    text = _SPACED_DOMAIN.sub(" ", text)
     return _HANDLE.sub(" ", text)
 
 

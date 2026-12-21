@@ -65,6 +65,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 2. Leakage audit | `notebooks/02_leakage_audit.ipynb` | [docs/step_02_leakage_audit.md](docs/step_02_leakage_audit.md) |
 | 3. Cleaning & preprocessing | `notebooks/03_cleaning.ipynb` | [docs/step_03_cleaning.md](docs/step_03_cleaning.md) |
 | 4. Row filtering & splits | `notebooks/04_split.ipynb` | [docs/step_04_split.md](docs/step_04_split.md) |
+| 5. Baseline (TF-IDF + logistic regression) | `notebooks/05_baseline.ipynb` | [docs/step_05_baseline.md](docs/step_05_baseline.md) |
 
 More rows are added as the steps are completed.
 
@@ -88,11 +89,14 @@ More rows are added as the steps are completed.
 
 ## Results
 
-No models trained yet.
+Validation scores (test sets are used once, at the end). Main metric: macro-F1.
 
 | Model | Split | Accuracy | F1 (macro) |
 |-------|-------|----------|------------|
-| –     | –     | –        | –          |
+| Dummy (always "real") | random val | 0.5617 | 0.3597 |
+| TF-IDF + logistic regression (step 5) | random val | 0.9382 | 0.9373 |
+| TF-IDF + logistic regression (step 5) | source val (same sources as train) | 0.9402 | 0.9383 |
+| *Same model without de-leaking (reference only)* | random val | 0.9550 | 0.9543 |
 
 ## Documentation
 

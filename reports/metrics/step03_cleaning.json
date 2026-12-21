@@ -8,9 +8,9 @@
   },
   "chars_removed_pct": {
     "real": {
-      "mean": 1.9,
-      "50%": 1.18,
-      "75%": 2.21,
+      "mean": 1.92,
+      "50%": 1.19,
+      "75%": 2.24,
       "max": 49.58
     },
     "fake": {
@@ -46,14 +46,14 @@
     "mentions_nytimes": {
       "real before %": 6.391,
       "fake before %": 4.886,
-      "real after %": 5.805,
+      "real after %": 5.802,
       "fake after %": 4.771,
       "purity after": 0.609
     },
     "mentions_breitbart": {
       "real before %": 5.26,
       "fake before %": 3.525,
-      "real after %": 4.907,
+      "real after %": 4.895,
       "fake after %": 3.439,
       "purity after": 0.646
     },
@@ -187,7 +187,7 @@
       "real before %": 15.085,
       "fake before %": 26.777,
       "real after %": 15.085,
-      "fake after %": 26.781,
+      "fake after %": 26.777,
       "purity after": 0.581
     },
     "year_2017": {
@@ -242,10 +242,10 @@
   },
   "vocabulary_size": {
     "raw (case-sensitive)": 242478,
-    "de-leaked": 220586,
-    "+ lowercase (saved)": 174046,
-    "+ stopwords removed": 173730,
-    "+ lemmatized": 149995
+    "de-leaked": 220376,
+    "+ lowercase (saved)": 173863,
+    "+ stopwords removed": 173547,
+    "+ lemmatized": 149812
   },
   "median_tokens": {
     "real": {

@@ -183,7 +183,7 @@ articles.
 
 | Class | Mean | Median | 75th pct | Max |
 |---|---|---|---|---|
-| real | 1.90% | 1.18% | 2.21% | 49.58% |
+| real | 1.92% | 1.19% | 2.24% | 49.58% |
 | fake | 2.75% | 1.23% | 3.06% | 100.00% |
 
 So de-leaking is light: a typical article loses about 1% of its characters. The 100%
@@ -283,10 +283,10 @@ one by one has diminishing returns. The remaining safety nets are the source-bas
 | Stage | Distinct tokens | Change |
 |---|---|---|
 | raw (case-sensitive) | 242,478 | |
-| de-leaked | 220,586 | −9.0% |
-| + lowercase, punctuation handled (**saved**) | 174,046 | −21.1% |
-| + stopwords removed | 173,730 | −316 tokens |
-| + lemmatized | 149,995 | −13.7% |
+| de-leaked | 220,376 | −9.1% |
+| + lowercase, punctuation handled (**saved**) | 173,863 | −21.1% |
+| + stopwords removed | 173,547 | −316 tokens |
+| + lemmatized | 149,812 | −13.7% |
 
 Median tokens per article: real 445 → 257 without stopwords, fake 397 → 212.
 
@@ -298,7 +298,7 @@ Median tokens per article: real 445 → 257 without stopwords, fake 397 → 212.
   → `senator run election campaign raise million`. It loses tense and number (`raised` vs
   `raise`), which can carry style. Kept **off** by default and left as a flag to compare
   in step 6.
-- **De-leaking alone** removed 21,892 distinct tokens: URLs, handles, e-mail fragments,
+- **De-leaking alone** removed 22,102 distinct tokens: URLs, handles, e-mail fragments,
   credit names. Many of those were perfect single-source identifiers.
 
 ### E. Two bugs found by the re-audit (fixed)
@@ -313,6 +313,14 @@ Median tokens per article: real 445 → 257 without stopwords, fake 397 → 212.
 
 Both now have tests. A half-removed fingerprint is still a fingerprint (`eitbart com`
 appeared in 134 real articles and 0 fake ones).
+
+3. **Found later, in step 5** (the baseline's top features): `pic twitter` was a top "real"
+   feature. The real-class scrapers (NYT, Breitbart) stored every domain **with a space**:
+   `nytimes. com`, `breitbart. com`, `pic. twitter. com/…`. That's 1,194 real articles vs
+   12 fake ones, and T3's URL pattern only matched the unspaced form. **Fix:** a
+   `_SPACED_DOMAIN` pattern (lowercase TLD only, so "the internet. Net neutrality" is
+   safe). Steps 3–5 were re-run; the step-4 splits did not change. The numbers in this
+   doc are from the re-run.
 
 ### F. Side effects
 
