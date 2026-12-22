@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-22T19:29:34+00:00",
+  "model": {
+    "text_options": {
+      "lemmatize": true
+    },
+    "features": "word 1-2",
+    "classifier": "linear_svm",
+    "alpha": 0.1
+  },
+  "text_options": {
+    "lowercase": true,
+    "numbers": "keep",
+    "punctuation": "keep_excl_q",
+    "remove_stopwords": false,
+    "lemmatize": true
+  },
+  "label_names": {
+    "0": "real",
+    "1": "fake"
+  },
+  "trained_on": "split_random == 'train'",
+  "n_train": 42767,
+  "n_features": 797200,
+  "validation": {
+    "split": "split_random == 'val'",
+    "n": 9163,
+    "macro_f1": 0.9585988937095813,
+    "accuracy": 0.9591836734693877,
+    "roc_auc": 0.992335447407959,
+    "recall": {
+      "real": 0.9595881095783951,
+      "fake": 0.9586653386454184
+    },
+    "margin": {
+      "share_inside": 0.39015606242497,
+      "error_inside": 0.10125874125874126,
+      "error_outside": 0.0021474588403722263,
+      "share_of_errors_inside": 0.9679144385026738
+    }
+  },
+  "fit_seconds": 25.2,
+  "sklearn_version": "1.10.0",
+  "seed": 42,
+  "disclaimer": "Style/source classifier trained on WELFake: it does not check facts. 'fake' means 'reads like the articles labelled fake in this dataset'."
+}

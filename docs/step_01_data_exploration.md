@@ -41,7 +41,7 @@ Here we count "words" crudely by splitting on whitespace:
 The punctuation stays attached to the words. Proper tokenization comes in step 3.
 
 **Why it matters.** Lengths in tokens drive memory use and truncation decisions,
-and transformers in step 9 can only read a limited number of tokens.
+and transformers in step 8 can only read a limited number of tokens.
 
 ### 4. Class balance
 

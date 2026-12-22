@@ -17,7 +17,7 @@ Data lives in `data/`, split by how "finished" it is.
 
 **Why it matters.** Code inside notebooks gets copy-pasted, run out of order and is hard
 to test. A function in a `.py` file can be imported by every notebook, tested with
-pytest, and reused later in a prediction script (step 10).
+pytest, and reused later in a prediction script (step 9).
 
 **Tiny example.**
 
@@ -158,7 +158,7 @@ def set_seed(seed):
     torch.manual_seed(seed)
 ```
 
-This seeds Python and NumPy, plus PyTorch if it's installed (we'll need it in step 9).
+This seeds Python and NumPy, plus PyTorch if it's installed (we'll need it in step 8).
 We don't install PyTorch yet: it's large and not needed until then.
 
 ### `pip install -e .`, explained
@@ -192,7 +192,7 @@ No data was used in this step. Test run:
 | Add modules only in the step that needs them | Each file arrives with real code, tests and a doc | Creating 7 empty files now |
 | YAML + dataclass for config | Simple and readable, enough for this size | Hydra / OmegaConf (powerful but a lot to learn at once). Python constants file (mixes settings with code) |
 | Pin exact versions | Reproducible results | `>=` ranges (convenient, but a future release can change results) |
-| No PyTorch / transformers yet | Big downloads, only needed in optional step 9 | Installing everything up front |
+| No PyTorch / transformers yet | Big downloads, only needed in step 8 | Installing everything up front |
 
 ---
 

@@ -69,6 +69,7 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 6. Model selection | `notebooks/06_model_selection.ipynb` | [docs/step_06_model_selection.md](docs/step_06_model_selection.md) |
 | 7. Error analysis & feature inspection | `notebooks/07_error_analysis.ipynb` | [docs/step_07_error_analysis.md](docs/step_07_error_analysis.md) |
 | 8. Transformer (Google Colab) | `notebooks/08_transformer.ipynb` | [docs/step_08_transformer.md](docs/step_08_transformer.md) |
+| 9. Prediction script | `python -m fake_news.predict` | [docs/step_09_prediction.md](docs/step_09_prediction.md) |
 
 More rows are added as the steps are completed.
 
@@ -109,6 +110,19 @@ the chosen model ranks well (ROC-AUC 0.850) but calls 79% of real articles from 
 Where the chosen model fails (step 7, random validation): 0.4% errors on Reuters and 0.9% on NYT,
 but 21.5% on Breitbart and 14.9% on real articles from other outlets. Several confident "errors"
 are wire stories re-posted by "fake" sites (label noise from source-based labelling).
+
+## Predicting on new articles (step 9)
+
+```bash
+python -m fake_news.predict train                       # once: saves models/step09_svm_random.joblib
+python -m fake_news.predict predict --title "..." --text "..." --explain
+python -m fake_news.predict predict --input articles.csv --output predictions.csv
+```
+
+Each prediction comes with the SVM score and a margin band. On random validation, articles
+outside the margin (`|score| ≥ 1`, 61%) have a 0.2% error rate and those inside have 10.1%.
+On unseen outlets the band is much weaker (25% errors outside the margin). See
+[docs/step_09_prediction.md](docs/step_09_prediction.md).
 
 ## Documentation
 

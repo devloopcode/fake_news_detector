@@ -25,6 +25,7 @@ New terms are added at each step (the step number is in brackets).
 | **Datasheet (for a dataset)** [1] | A document describing a dataset's origin, labels, collection process and known biases. |
 | **Dateline** [2] | The place/agency line at the start of a news article, e.g. `WASHINGTON (Reuters) -`. |
 | **De-leaking** [3] | Removing source fingerprints (tags, credits, sign-offs) from text so the model can't use them to guess the label. |
+| **Decision value** [9] | A linear SVM's raw output, `bias + Σ weight × feature value`. Its sign gives the class; it is not a probability. |
 | **Distribution shift** [4] | When the data a model sees in use differs from its training data (e.g. articles from new websites). |
 | **Document** [1] | One text in a corpus (here, one article). |
 | **Dummy classifier** [5] | A model that ignores the input (always the most frequent class, or random guesses). It gives the floor any real model must beat. |
@@ -47,8 +48,10 @@ New terms are added at each step (the step number is in brackets).
 | **Lowercasing** [3] | Converting text to lower case so `Trump`, `TRUMP` and `trump` count as one word. |
 | **LSH (Locality-Sensitive Hashing)** [2] | Hashing that puts similar items in the same bucket, so near-duplicates are found without comparing every pair. |
 | **Macro-F1** [4] | The average of the F1 scores of each class, so the smaller class counts as much as the larger one. |
+| **Margin (SVM)** [9] | The zone score between −1 and +1. Training pushes examples beyond it, so articles that land inside are the uncertain ones. |
 | **MinHash** [2] | A short signature of a set whose matching positions estimate the Jaccard similarity between two sets. |
 | **Mixed precision (fp16)** [8] | Training with most computations in 16-bit floats: faster on GPUs, with negligible loss of accuracy. |
+| **Model card** [9] | A short file describing a saved model: what it was trained on, its settings, scores and limits. |
 | **Model selection** [6] | Comparing configurations on validation data and choosing one, without using the test set. |
 | **Naive Bayes (complement)** [6] | A fast probabilistic classifier that treats words as independent; the complement variant is tuned for text. |
 | **Near-duplicate** [1] | Texts that are almost identical (e.g. same article, different headline). |
@@ -79,6 +82,7 @@ New terms are added at each step (the step number is in brackets).
 | **Test set** [0] | Data held back until the very end and used once to estimate real-world performance. Never used for choosing models. |
 | **TF-IDF** [5] | Term frequency × inverse document frequency: a word's weight grows with its count in the article and shrinks the more articles contain it. |
 | **Token** [1] | The basic unit of text a model processes, usually a word or sub-word. |
+| **Training/serving skew** [9] | When inputs at prediction time are processed differently from the training data, so scores are silently wrong. |
 | **Transformer** [8] | A neural network architecture built on attention layers that reads all tokens of a text together. |
 | **Truncation** [8] | Cutting an input to the model's maximum length (here, 256 tokens). |
 | **Union-find** [2] | A data structure that merges items into groups: if A~B and B~C, then A, B and C end up in one group. |
