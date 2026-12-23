@@ -70,8 +70,9 @@ keeps your results the same as on your laptop. Restart the runtime once after in
 | 7. Error analysis & feature inspection | `notebooks/07_error_analysis.ipynb` | [docs/step_07_error_analysis.md](docs/step_07_error_analysis.md) |
 | 8. Transformer (Google Colab) | `notebooks/08_transformer.ipynb` | [docs/step_08_transformer.md](docs/step_08_transformer.md) |
 | 9. Prediction script | `python -m fake_news.predict` | [docs/step_09_prediction.md](docs/step_09_prediction.md) |
+| 10. Final test evaluation | `notebooks/10_final_test.ipynb` | [docs/step_10_final_test.md](docs/step_10_final_test.md) |
 
-More rows are added as the steps are completed.
+Step 8 (transformer) code is ready, but its Colab run is not done yet, so it is not in the results.
 
 ## Dataset
 
@@ -93,7 +94,24 @@ More rows are added as the steps are completed.
 
 ## Results
 
-Validation scores (test sets are used once, at the end). Main metric: macro-F1.
+### Final test results (step 10, used once)
+
+Main metric: macro-F1, with 95% bootstrap intervals over near-duplicate groups.
+
+| Model | Test set | Macro-F1 | ROC-AUC | Recall real / fake |
+|-------|----------|----------|---------|--------------------|
+| **Linear SVM (chosen)** | random (same outlets as training) | **0.9538** [0.9495, 0.9578] | 0.9914 | 0.955 / 0.953 |
+| TF-IDF + logistic regression (step 5) | random | 0.9269 [0.9212, 0.9324] | 0.9810 | 0.929 / 0.927 |
+| **Linear SVM (chosen)** | source (NYT, Breitbart, Getty-image sites: unseen outlets) | **0.8282** [0.8228, 0.8337] | 0.9170 | 0.754 / 0.903 |
+| TF-IDF + logistic regression (step 5) | source | 0.7856 [0.7795, 0.7921] | 0.8750 | 0.664 / 0.911 |
+
+The random test is only 0.005 below validation, so the choices were not overfitted. On unseen outlets
+the score drops by 13 points, and real Breitbart articles are misclassified 46% of the time: the model
+learned outlet **style**, not truth.
+
+### Validation results (steps 5–7)
+
+Main metric: macro-F1.
 
 | Model | Split | Accuracy | F1 (macro) |
 |-------|-------|----------|------------|

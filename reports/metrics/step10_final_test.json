@@ -1,0 +1,218 @@
+{
+  "evaluated_on": "test",
+  "n_boot": 1000,
+  "seed": 42,
+  "frozen_model": {
+    "text_options": {
+      "lemmatize": true
+    },
+    "features": "word 1-2",
+    "classifier": "linear_svm",
+    "alpha": 0.1,
+    "saved_model_meta": {
+      "created": "2026-12-22T19:29:34+00:00",
+      "n_train": 42767,
+      "sklearn_version": "1.10.0"
+    }
+  },
+  "table": [
+    {
+      "model": "linear SVM (chosen)",
+      "setting": "R test",
+      "n": 9171,
+      "macro_f1": 0.9537648274221122,
+      "macro_f1_lo": 0.9495176838771766,
+      "macro_f1_hi": 0.9577602739173217,
+      "accuracy": 0.9544215461781703,
+      "accuracy_lo": 0.950174679820779,
+      "accuracy_hi": 0.9583888504965296,
+      "roc_auc": 0.9914130349001006,
+      "roc_auc_lo": 0.9900261559865327,
+      "roc_auc_hi": 0.9927358726557586,
+      "recall_real": 0.9553658063264118,
+      "recall_fake": 0.9532105525136884
+    },
+    {
+      "model": "TF-IDF + logreg (step 5)",
+      "setting": "R test",
+      "n": 9171,
+      "macro_f1": 0.926945347650574,
+      "macro_f1_lo": 0.9212463693216948,
+      "macro_f1_hi": 0.9324443427191202,
+      "accuracy": 0.9279249809181115,
+      "accuracy_lo": 0.9223317327535616,
+      "accuracy_hi": 0.9333117207773478,
+      "roc_auc": 0.9809649996324517,
+      "roc_auc_lo": 0.9786811520274699,
+      "roc_auc_hi": 0.9831850327748815,
+      "recall_real": 0.9287793518338832,
+      "recall_fake": 0.926829268292683
+    },
+    {
+      "model": "dummy (most frequent)",
+      "setting": "R test",
+      "n": 9171,
+      "macro_f1": 0.359745881038816,
+      "macro_f1_lo": 0.35536227352482314,
+      "macro_f1_hi": 0.36388345092459967,
+      "accuracy": 0.5618798386217424,
+      "accuracy_lo": 0.5512588838762063,
+      "accuracy_hi": 0.5720389629434874,
+      "roc_auc": 0.5,
+      "roc_auc_lo": 0.5,
+      "roc_auc_hi": 0.5,
+      "recall_real": 1.0,
+      "recall_fake": 0.0
+    },
+    {
+      "model": "linear SVM (chosen)",
+      "setting": "S test",
+      "n": 17392,
+      "macro_f1": 0.8281844221155339,
+      "macro_f1_lo": 0.8228079463114891,
+      "macro_f1_hi": 0.8336949267899696,
+      "accuracy": 0.8295193192272309,
+      "accuracy_lo": 0.824160485308493,
+      "accuracy_hi": 0.8351258911738237,
+      "roc_auc": 0.916963973866058,
+      "roc_auc_lo": 0.9129531347930234,
+      "roc_auc_hi": 0.9209347466614942,
+      "recall_real": 0.7535943892460549,
+      "recall_fake": 0.9030213873486478
+    },
+    {
+      "model": "TF-IDF + logreg (step 5)",
+      "setting": "S test",
+      "n": 17392,
+      "macro_f1": 0.7856455547247831,
+      "macro_f1_lo": 0.7795362042956338,
+      "macro_f1_hi": 0.7920774454091429,
+      "accuracy": 0.7896159153633855,
+      "accuracy_lo": 0.7834925723155088,
+      "accuracy_hi": 0.7958726012399094,
+      "roc_auc": 0.8750293169221619,
+      "roc_auc_lo": 0.8700718903913317,
+      "roc_auc_hi": 0.8801551512208602,
+      "recall_real": 0.6642898889538281,
+      "recall_fake": 0.9109426275885482
+    },
+    {
+      "model": "dummy (most frequent)",
+      "setting": "S test",
+      "n": 17392,
+      "macro_f1": 0.32971056384167724,
+      "macro_f1_lo": 0.32641329666960867,
+      "macro_f1_hi": 0.3328477093710859,
+      "accuracy": 0.4918928242870285,
+      "accuracy_lo": 0.48458987546139004,
+      "accuracy_hi": 0.4989081414475832,
+      "roc_auc": 0.5,
+      "roc_auc_lo": 0.5,
+      "roc_auc_hi": 0.5,
+      "recall_real": 1.0,
+      "recall_fake": 0.0
+    }
+  ],
+  "paired_svm_minus_logreg": {
+    "R macro_f1": {
+      "diff": 0.0268194797715382,
+      "lo": 0.022336319675602814,
+      "hi": 0.030709800146759714,
+      "share_above_0": 1.0
+    },
+    "R roc_auc": {
+      "diff": 0.010448035267648925,
+      "lo": 0.009028659660289373,
+      "hi": 0.011778451308955945,
+      "share_above_0": 1.0
+    },
+    "S macro_f1": {
+      "diff": 0.042538867390750745,
+      "lo": 0.03743094494626371,
+      "hi": 0.04728152207793779,
+      "share_above_0": 1.0
+    },
+    "S roc_auc": {
+      "diff": 0.04193465694389609,
+      "lo": 0.0391331231811499,
+      "hi": 0.044532784436631695,
+      "share_above_0": 1.0
+    }
+  },
+  "val_vs_eval": [
+    {
+      "setting": "R",
+      "evaluated on": "val",
+      "macro_f1": 0.9585988937095813,
+      "roc_auc": 0.992335447407959,
+      "recall_real": 0.9595881095783951,
+      "recall_fake": 0.9586653386454184,
+      "margin share_inside": 0.39015606242497,
+      "margin error_inside": 0.10125874125874126,
+      "margin error_outside": 0.0021474588403722263,
+      "margin share_of_errors_inside": 0.9679144385026738
+    },
+    {
+      "setting": "R",
+      "evaluated on": "test",
+      "macro_f1": 0.9537648274221122,
+      "roc_auc": 0.9914130349001006,
+      "recall_real": 0.9553658063264118,
+      "recall_fake": 0.9532105525136884,
+      "margin share_inside": 0.3940682586413695,
+      "margin error_inside": 0.11261759822910902,
+      "margin error_outside": 0.0019794853338132084,
+      "margin share_of_errors_inside": 0.9736842105263158
+    },
+    {
+      "setting": "S",
+      "evaluated on": "val",
+      "macro_f1": 0.9562621346694471,
+      "roc_auc": 0.9928492145737386,
+      "recall_real": 0.9616679616679616,
+      "recall_fake": 0.9518477043673013,
+      "margin share_inside": 0.38807339449541284,
+      "margin error_inside": 0.10677698975571316,
+      "margin error_outside": 0.0014992503748125937,
+      "margin share_of_errors_inside": 0.9783393501805054
+    },
+    {
+      "setting": "S",
+      "evaluated on": "test",
+      "macro_f1": 0.8281844221155339,
+      "roc_auc": 0.916963973866058,
+      "recall_real": 0.7535943892460549,
+      "recall_fake": 0.9030213873486478,
+      "margin share_inside": 0.7850735970561178,
+      "margin error_inside": 0.21202577999121136,
+      "margin error_outside": 0.018726591760299626,
+      "margin share_of_errors_inside": 0.9763912310286678
+    }
+  ],
+  "source_by_group": [
+    {
+      "source_group": "breitbart",
+      "label": 0,
+      "n": 2329,
+      "error_rate": 0.45513095749248605,
+      "median_score": -0.06264918919223272,
+      "share_inside_margin": 0.9132674967797338
+    },
+    {
+      "source_group": "featured_image",
+      "label": 1,
+      "n": 8836,
+      "error_rate": 0.0969895880488909,
+      "median_score": 0.6741814797205437,
+      "share_inside_margin": 0.7314395654142146
+    },
+    {
+      "source_group": "nyt",
+      "label": 0,
+      "n": 6221,
+      "error_rate": 0.16830091625140653,
+      "median_score": -0.5447452118521996,
+      "share_inside_margin": 0.8132133097572738
+    }
+  ]
+}

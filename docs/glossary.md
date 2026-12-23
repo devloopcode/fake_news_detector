@@ -10,9 +10,11 @@ New terms are added at each step (the step number is in brackets).
 | **Baseline model** [5] | A simple reference model. A new model is only worth its complexity if it clearly beats the baseline. |
 | **Bigram / n-gram** [5] | A sequence of n consecutive tokens: `new york` is a bigram (n = 2). |
 | **Boilerplate** [2] | Text repeated across many documents by the publishing system (datelines, photo credits, sign-offs), not by the story. |
+| **Bootstrap interval** [10] | Resample the evaluation set with replacement many times and recompute the metric; the middle 95% of results is a 95% interval. |
 | **Character n-gram** [1] | A sequence of n consecutive characters, e.g. `"ing"` is a character 3-gram. |
 | **Checkpoint** [8] | A saved snapshot of a model during training (weights, optimizer, progress), used to resume after an interruption. |
 | **Class balance** [1] | How many examples each label has. Strong imbalance makes accuracy misleading. |
+| **Cluster bootstrap** [10] | A bootstrap that resamples whole groups (here, near-duplicate stories) instead of single rows, because rows in a group aren't independent. |
 | **Config file** [0] | A file (here YAML) that holds settings such as paths, seed and hyperparameters, so code does not hard-code them. |
 | **Conflicting duplicate** [1] | The same text appearing with different labels: a sign of label noise. |
 | **Confusion matrix** [5] | A table of true vs predicted classes: correct predictions on the diagonal, the two kinds of error off it. |
@@ -57,7 +59,9 @@ New terms are added at each step (the step number is in brackets).
 | **Near-duplicate** [1] | Texts that are almost identical (e.g. same article, different headline). |
 | **Normalization (text)** [3] | Making equivalent text look the same: case, quotes, numbers, punctuation, whitespace. |
 | **Overfitting** [5] | When a model fits its training data much better than new data, because it memorized details that don't generalize. |
+| **Paired comparison** [10] | Comparing two models on the same resampled articles, so the difference isn't blurred by which articles happen to be hard. |
 | **Parquet** [3] | A compressed, column-based file format. It keeps column types and loads much faster than CSV. |
+| **Pre-registration** [10] | Writing down the evaluation plan before seeing the results, so nothing can be chosen from them. |
 | **Precision** [5] | Of the articles predicted as a class, the share that really belong to it. |
 | **Pretraining** [8] | Training a model on a large general corpus (e.g. predicting masked words) before adapting it to a task. |
 | **Purity (of a pattern)** [2] | Among documents containing a pattern, the share that belong to its majority class. |
